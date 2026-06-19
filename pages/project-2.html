@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Store Management | Portfolio</title>
+  <meta name="description" content="Online Store Management project details.">
+
+  <!-- CSS Entrypoint -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="../css/sections/project-detail.css">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22 fill=%22%23C1121F%22 font-family=%22Bebas Neue, sans-serif%22 font-weight=%22bold%22>JN</text></svg>">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'dark';
+      document.documentElement.className = savedTheme;
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Sticky Navbar Header -->
+  <header class="navbar" id="mainNavbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="logo" id="logoLink">JN</a>
+
+      <nav class="nav-menu" id="desktopNav">
+        <a href="../index.html" class="nav-link" id="nav-hero">Home</a>
+        <a href="../index.html#about" class="nav-link" id="nav-about">About Me</a>
+        <a href="../index.html#experience" class="nav-link" id="nav-experience">Experience</a>
+        <a href="../index.html#services" class="nav-link" id="nav-services">Services</a>
+        <a href="../index.html#skills" class="nav-link" id="nav-skills">Skills</a>
+        <a href="../index.html#projects" class="nav-link active" id="nav-projects">Work</a>
+        <a href="../index.html#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle light/dark theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay">
+    <nav class="mobile-overlay-links">
+      <a href="../index.html" class="nav-link" id="m-nav-hero">Home</a>
+      <a href="../index.html#about" class="nav-link" id="m-nav-about">About Me</a>
+      <a href="../index.html#experience" class="nav-link" id="m-nav-experience">Experience</a>
+      <a href="../index.html#services" class="nav-link" id="m-nav-services">Services</a>
+      <a href="../index.html#skills" class="nav-link" id="m-nav-skills">Skills</a>
+      <a href="../index.html#projects" class="nav-link active" id="m-nav-projects">Work</a>
+      <a href="../index.html#contact" class="nav-link" id="m-nav-contact">Contact</a>
+    </nav>
+  </div>
+
+  <main class="project-detail-main">
+    <div class="container breadcrumb-section">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a> &gt; 
+        <a href="../index.html#projects">Work</a> &gt; 
+        <span class="current-page">Online Store Management</span>
+      </div>
+      <a href="../index.html#projects" class="back-button">&larr; Back to Work</a>
+    </div>
+
+    <div class="container project-hero">
+      <h1 class="project-headline">Online Store Management</h1>
+      
+      <div class="project-metadata-grid">
+        <div class="metadata-col">
+          <span class="metadata-label">Category</span>
+          <span class="metadata-value">E-commerce Support</span>
+        </div>
+        <div class="metadata-col">
+          <span class="metadata-label">Tools Used</span>
+          <span class="metadata-value">Shopify, Zendesk</span>
+        </div>
+        <div class="metadata-col">
+          <span class="metadata-label">Year</span>
+          <span class="metadata-value">2025</span>
+        </div>
+      </div>
+      <hr class="project-divider">
+    </div>
+
+    <div class="container project-slider">
+      <div class="slider-wrapper">
+        <div class="slide slide-1 active"></div>
+        <div class="slide slide-2"></div>
+        <div class="slide slide-3"></div>
+      </div>
+      
+      <button class="slider-btn slider-prev"><i class="fa-solid fa-arrow-left"></i></button>
+      <button class="slider-btn slider-next"><i class="fa-solid fa-arrow-right"></i></button>
+
+      <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+
+    <div class="container project-details-layout">
+      <!-- Left Column -->
+      <div class="project-content">
+        <div class="content-section">
+          <h2 class="section-title">Project Overview</h2>
+          <p>Managed full Shopify store operations including product listings, order processing, customer inquiries, and inventory monitoring.</p>
+        </div>
+        
+        <div class="content-section">
+          <h2 class="section-title">The Challenge</h2>
+          <p>The client's store was experiencing rapid growth but the customer service was lagging and orders were frequently delayed due to manual processing.</p>
+        </div>
+
+        <div class="content-section">
+          <h2 class="section-title">My Approach</h2>
+          <p>I set up automated inventory alerts, standardized customer reply templates in Zendesk, and streamlined the Shopify order fulfillment process.</p>
+        </div>
+
+        <div class="content-section">
+          <h2 class="section-title">Results</h2>
+          <p>Reduced average customer response time by 80% and increased order processing efficiency by over 40%.</p>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="project-sidebar">
+        <div class="project-info-card">
+          <div class="info-row">
+            <span class="info-label">Project Type</span>
+            <span class="info-value">E-commerce</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Tools Used</span>
+            <span class="info-value">Shopify, Zendesk, Excel</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Category</span>
+            <span class="info-value">E-commerce Support</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Duration</span>
+            <span class="info-value">Ongoing</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Status</span>
+            <span class="info-value">Active</span>
+          </div>
+          
+          <a href="#" class="btn btn-primary view-live-btn">View Live Project</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container next-project-section">
+      <div class="next-project-content">
+        <div class="next-project-info">
+          <span class="next-label">Next Project</span>
+          <h3 class="next-title">Brand Identity Design</h3>
+        </div>
+        <a href="project-3.html" class="next-link">View Project &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container" style="border-top: 0.5px solid var(--border); padding: 32px 0;">
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+      <span style="font-size: 13px; color: var(--text-muted);" id="footerCopyright">
+        © 2026 Your Name. All rights reserved.
+      </span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slides = document.querySelectorAll('.slide');
+      const dots = document.querySelectorAll('.dot');
+      const prevBtn = document.querySelector('.slider-prev');
+      const nextBtn = document.querySelector('.slider-next');
+      let currentSlide = 0;
+      let slideInterval;
+
+      function goToSlide(index) {
+        slides[currentSlide].classList.remove('active');
+        dots[currentSlide].classList.remove('active');
+        currentSlide = (index + slides.length) % slides.length;
+        slides[currentSlide].classList.add('active');
+        dots[currentSlide].classList.add('active');
+      }
+
+      function nextSlide() {
+        goToSlide(currentSlide + 1);
+      }
+
+      function prevSlide() {
+        goToSlide(currentSlide - 1);
+      }
+
+      function startSlider() {
+        slideInterval = setInterval(nextSlide, 4000);
+      }
+
+      function stopSlider() {
+        clearInterval(slideInterval);
+      }
+
+      if (prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', () => {
+          prevSlide();
+          stopSlider();
+          startSlider();
+        });
+        
+        nextBtn.addEventListener('click', () => {
+          nextSlide();
+          stopSlider();
+          startSlider();
+        });
+      }
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          goToSlide(index);
+          stopSlider();
+          startSlider();
+        });
+      });
+
+      startSlider();
+      
+      const themeToggle = document.getElementById('themeToggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const current = document.documentElement.classList.contains('light') ? 'light' : 'dark';
+          const next = current === 'light' ? 'dark' : 'light';
+          document.documentElement.classList.remove(current);
+          document.documentElement.classList.add(next);
+          localStorage.setItem('theme', next);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+/* Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Typography base definitions */
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  color: var(--text-muted);
+}
+
+/* Dual Typography Logic — CRITICAL */
+.dual-heading {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2.5rem;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.dual-heading .bold-word {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(48px, 8vw, 96px);
+  line-height: 0.95;
+  display: block;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+  transition: color 0.3s ease;
+}
+
+html.light .dual-heading .bold-word {
+  color: var(--text-primary); /* #0e0e0c */
+}
+
+.dual-heading .script-word {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 700;
+  text-transform: lowercase;
+  color: var(--red); /* Deep Red #C1121F */
+  position: absolute;
+  bottom: -0.15em;
+  right: -0.2em;
+  transform: rotate(-6deg);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Fix flex stretching so dual headings wrap their text exactly, allowing absolute overlap positioning to work properly */
+.about-bio-card .dual-heading,
+.skills-left .dual-heading,
+.contact-left-card .dual-heading {
+  align-self: flex-start;
+}

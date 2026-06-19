@@ -1,0 +1,224 @@
+/* Services Section Redesign */
+.services-section {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  padding: 120px var(--section-padding-x);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--bg-page);
+  overflow: hidden;
+}
+
+.services-header {
+  margin-bottom: 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.services-subtext {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 16px auto 0 auto;
+  text-align: center;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  align-items: start;
+  padding: 0 24px;
+}
+
+/* Base Card Style */
+.service-card {
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 0;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  transition: translate 0.3s ease;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.service-card:hover {
+  translate: 0 -4px;
+}
+
+.service-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.service-icon {
+  font-size: 18px;
+}
+
+.service-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+  min-height: 90px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.service-desc {
+  font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+
+.service-long-desc {
+  font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+/* Card Variants */
+
+/* Card 1: Administration */
+.svc-dark {
+  background-color: var(--bg-card);
+  border: 0.5px solid var(--border);
+}
+
+.svc-dark .service-icon-wrapper {
+  background-color: rgba(193, 18, 31, 0.12);
+}
+
+.svc-dark .service-icon {
+  color: var(--red);
+}
+
+.svc-dark .service-title {
+  color: var(--text-primary);
+}
+
+.svc-dark .service-desc {
+  color: var(--text-muted);
+}
+
+.svc-dark .service-long-desc {
+  color: var(--text-muted);
+}
+
+/* Card 2: E-commerce Support */
+.svc-red {
+  background-color: var(--red);
+  border: 0.5px solid #8B0000;
+}
+
+.svc-red .service-icon-wrapper {
+  background-color: rgba(245, 230, 211, 0.2);
+}
+
+.svc-red .service-icon {
+  color: var(--cream);
+}
+
+.svc-red .service-title {
+  color: var(--cream);
+}
+
+.svc-red .service-desc {
+  color: var(--cream);
+  opacity: 0.8;
+}
+
+.svc-red .service-long-desc {
+  color: var(--cream);
+  opacity: 0.7;
+}
+
+/* Card 3: Graphic Design */
+.svc-cream {
+  background-color: var(--cream);
+  border: 0.5px solid var(--border);
+}
+
+.svc-cream .service-icon-wrapper {
+  background-color: rgba(193, 18, 31, 0.1);
+}
+
+.svc-cream .service-icon {
+  color: var(--red);
+}
+
+.svc-cream .service-title {
+  color: #0e0e0c;
+}
+
+.svc-cream .service-desc {
+  color: #6e6e73;
+}
+
+.svc-cream .service-long-desc {
+  color: #6e6e73;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1400px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    max-width: 1100px;
+    margin-left: 0;
+    transform: none;
+    padding: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-title {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .services-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+
+  .service-title {
+    min-height: auto;
+  }
+}

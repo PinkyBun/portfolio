@@ -1,0 +1,134 @@
+/* How We Work Section Styles */
+.process-section {
+  padding: 80px 0;
+}
+
+.process-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.process-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.25rem;
+  position: relative;
+
+  /* Exact same container settings as Services section */
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 1rem 24px;
+}
+
+/* Connectors (Desktop Only) */
+.process-connector {
+  position: absolute;
+  height: 1px;
+  background: var(--border);
+  z-index: 0;
+  left: 24px;
+  right: 24px;
+  top: 136px;
+  display: none;
+}
+
+.process-card {
+  z-index: 1;
+  /* Stay above connectors */
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  padding: 1.5rem 1.25rem;
+  /* Increased padding */
+}
+
+.process-card:hover {
+  transform: translateY(-4px);
+}
+
+.process-number {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem;
+  color: var(--red);
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.process-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.process-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.process-deliverable {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  line-height: 1.4;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+  /* Push to bottom */
+}
+
+.deliverable-label {
+  font-weight: 700;
+  color: var(--red);
+}
+
+@media (min-width: 1025px) {
+  .process-connector {
+    display: block;
+  }
+}
+
+@media (max-width: 1200px) {
+  .process-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+@media (max-width: 991px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .process-section {
+    padding: 60px 0;
+  }
+}

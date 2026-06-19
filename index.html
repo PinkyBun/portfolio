@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jasmine Nalda | Virtual Assistant & Graphic Designer Philippines</title>
+  <meta name="description"
+    content="Hire Jasmine Nalda, a reliable Virtual Assistant and Graphic Designer from the Philippines. Specializing in admin support, e-commerce, and creative design.">
+
+  <!-- CSS Entrypoint -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22 fill=%22%23C1121F%22 font-family=%22Bebas Neue, sans-serif%22 font-weight=%22bold%22>JN</text></svg>">
+
+  <!-- Anti-Flash Inline Theme Checker -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'dark';
+      document.documentElement.className = savedTheme;
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="progressBar"></div>
+  </div>
+
+
+
+  <!-- Sticky Navbar Header -->
+  <header class="navbar" id="mainNavbar">
+    <div class="navbar-container">
+      <a href="#hero" class="logo" id="logoLink">JN</a>
+
+      <!-- Desktop menu links -->
+      <nav class="nav-menu" id="desktopNav">
+        <a href="#hero" class="nav-link active" id="nav-hero">Home</a>
+        <a href="#about" class="nav-link" id="nav-about">About Me</a>
+
+        <a href="#services" class="nav-link" id="nav-services">Services</a>
+        <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Work</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <!-- Right Nav actions -->
+      <div class="nav-actions">
+        <!-- Theme toggle switch -->
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle light/dark theme">
+          <!-- Sun icon for light mode -->
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon icon for dark mode -->
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile hamburger toggler -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Overlay Nav Drawer -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <nav class="mobile-overlay-links">
+      <a href="#hero" class="nav-link active" id="m-nav-hero">Home</a>
+      <a href="#about" class="nav-link" id="m-nav-about">About Me</a>
+
+      <a href="#services" class="nav-link" id="m-nav-services">Services</a>
+      <a href="#skills" class="nav-link" id="m-nav-skills">Skills</a>
+      <a href="#projects" class="nav-link" id="m-nav-projects">Work</a>
+      <a href="#contact" class="nav-link" id="m-nav-contact">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="hero-section" id="hero">
+
+      <div class="hero-container">
+
+        <!-- Left Column -->
+        <div class="hero-left">
+
+          <!-- Row 1: Available Badge -->
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Available for Work</span>
+          </div>
+
+          <!-- Row 2: Tagline -->
+          <div class="hero-tagline">Your Tasks Handled. Your Goals Achieved.</div>
+
+          <!-- Row 3: Name Dual Typography -->
+          <div class="hero-name-wrapper">
+            <h1 class="hero-name-bold" id="heroName">Jasmine Nalda</h1>
+            <span class="hero-name-cursive">virtual assistant</span>
+          </div>
+
+          <!-- Row 4: Title -->
+          <h2 class="hero-title" id="heroTitle">Virtual Assistant and Graphic Designer</h2>
+
+          <!-- Row 5: Description -->
+          <p class="hero-desc" id="heroDescription">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+
+          <!-- Row 6: CTA Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="hero-btn-outline" id="heroBtn1">View My Work</a>
+            <a href="#contact" class="hero-btn-filled" id="heroBtn2">Get in Touch</a>
+          </div>
+
+          <!-- Row 7: Social Icon Buttons -->
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/jasminenalda/" class="hero-social-btn" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/jasmine.nalda.0722/" class="hero-social-btn" aria-label="Facebook"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#contact" class="hero-social-btn" id="heroEmailSocial" aria-label="Email"><i
+                class="fa-solid fa-envelope"></i></a>
+          </div>
+
+        </div>
+
+        <!-- Right Column (Photo) -->
+        <div class="hero-right">
+          <div class="hero-image-wrapper">
+            <div class="hero-image-placeholder" id="heroPhotoBox">
+              <img src="img/profile/hero-photo.png" alt="Hero Portrait" onerror="this.style.display='none'">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 2: About Me -->
+    <section class="about-section" id="about">
+      <div class="container about-new-grid">
+        <!-- LEFT COLUMN -->
+        <div class="about-left-col">
+          <!-- Card 1: Experience -->
+          <div class="card card-default about-exp-card">
+            <div class="about-card-header">
+              <h3 class="about-card-title">Experience</h3>
+              <span class="about-card-subtitle">PROFESSIONAL JOURNEY</span>
+            </div>
+            <div class="about-timeline">
+              <!-- Item 1 -->
+              <div class="about-timeline-item">
+                <div class="about-timeline-dot"></div>
+                <div class="about-timeline-content">
+                  <div class="about-timeline-head">
+                    <h4 class="about-timeline-title">OJT Internship – Station Division</h4>
+                    <span class="about-badge">RECENT</span>
+                  </div>
+                  <p class="about-timeline-subtext">DOTr – MRT3 Depot Office</p>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="about-timeline-item">
+                <div class="about-timeline-dot"></div>
+                <div class="about-timeline-content">
+                  <div class="about-timeline-head">
+                    <h4 class="about-timeline-title">Student Assistant</h4>
+                    <span class="about-badge">COMPLETED</span>
+                  </div>
+                  <p class="about-timeline-subtext">Systems Plus Computer College – Caloocan</p>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="about-timeline-item">
+                <div class="about-timeline-dot"></div>
+                <div class="about-timeline-content">
+                  <div class="about-timeline-head">
+                    <h4 class="about-timeline-title">Academic Systems Project Lead</h4>
+                    <span class="about-badge">COMPLETED</span>
+                  </div>
+                  <p class="about-timeline-subtext">Capstone Project</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Education -->
+          <div class="card card-default about-edu-card">
+            <div class="about-card-header">
+              <h3 class="about-card-title">Education</h3>
+              <span class="about-card-subtitle">ACADEMIC BACKGROUND</span>
+            </div>
+            <div class="about-edu-list">
+              <!-- Item 1 -->
+              <div class="about-edu-item">
+                <div class="about-edu-head">
+                  <h4 class="about-edu-title">Bachelor of Science in Information Technology</h4>
+                  <span class="about-badge">2022 – 2026</span>
+                </div>
+                <p class="about-edu-subtext">Systems Plus Computer College – Caloocan City</p>
+              </div>
+              <!-- Item 2 -->
+              <div class="about-edu-item">
+                <div class="about-edu-head">
+                  <h4 class="about-edu-title">STEM – Academic Achiever</h4>
+                  <span class="about-badge">2020 – 2022</span>
+                </div>
+                <p class="about-edu-subtext">Arellano University – Elisa Esguerra Campus</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="about-right-col">
+
+          <!-- Block 2: About card -->
+          <div class="card card-light about-bio-card">
+            <div class="dual-heading about-header" style="margin-bottom: 24px;">
+              <span class="bold-word">ABOUT ME</span>
+              <span class="script-word">my story</span>
+            </div>
+
+            <div class="about-bio-content">
+              <div class="about-bio-group">
+                <span class="about-bio-label"><span class="red-arrow">&gt;</span> WHO I AM</span>
+                <p class="about-bio-text">
+                  A fresh graduate in Bachelor of Science in Information Technology from Systems Plus Computer College -
+                  Caloocan. I completed my OJT at the Department of Transportation — MRT3 Depot Office where I gained
+                  real-world experience in data entry, record keeping, and office documentation. On the side, I also
+                  enjoy
+                  building web and mobile applications as part of my academic projects.
+                </p>
+              </div>
+
+              <div class="about-bio-group">
+                <span class="about-bio-label"><span class="red-arrow">&gt;</span> WHAT I CAN DO</span>
+                <p class="about-bio-text">
+                  I can help with data entry and organization, report preparation, document management, basic IT
+                  support,
+                  and design tasks using tools like MS Office, Google Workspace, Canva, Figma, and Power BI. I also have
+                  a
+                  background in developing simple systems and applications for academic requirements. I'm comfortable
+                  working in both office and remote environments.
+                </p>
+              </div>
+
+              <div class="about-bio-group">
+                <span class="about-bio-label"><span class="red-arrow">&gt;</span> WHAT I'M LOOKING FOR</span>
+                <p class="about-bio-text">
+                  I'm looking for an entry-level opportunity where I can apply my skills, continue learning, and grow in
+                  a
+                  professional environment. I'm open to roles in administrative support, data management, IT support,
+                  development or any position where I can contribute and develop my career.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Section 4: Services & Solutions -->
+    <section class="services-section" id="services">
+      <div class="services-header">
+        <div class="dual-heading">
+          <span class="bold-word">SERVICES</span>
+          <span class="script-word">solutions</span>
+        </div>
+        <p class="services-subtext">From administrative tasks to creative design, I offer reliable and high-quality
+          services to help your business grow.</p>
+      </div>
+
+      <!-- Services grid container -->
+      <div class="services-grid" id="servicesGrid">
+        <!-- Dynamically populated via JS -->
+      </div>
+    </section>
+
+    <!-- Section 5: Skills & Expertise -->
+    <section class="skills-section" id="skills">
+      <div class="container skills-grid">
+        <!-- Left: dual heading + details + pills -->
+        <div class="skills-left" id="skillsLeftContent">
+          <div class="dual-heading">
+            <span class="bold-word">SKILLS</span>
+            <span class="script-word">expertise</span>
+          </div>
+          <p class="skills-intro" id="skillsIntro">
+            Here are the skills and expertise I bring to support your business with thoughtful organization, seamless
+            e-commerce help, and visuals that leave a lasting impression.
+          </p>
+
+          <!-- Skills list groups container -->
+          <div class="skills-groups-wrapper" id="skillsGroupsContainer">
+            <!-- Dynamically populated via JS -->
+          </div>
+        </div>
+
+        <!-- Right: Tools bento grid -->
+        <div class="skills-right">
+          <span class="tools-label">Tools I use</span>
+          <div class="bento-grid" id="toolsBentoGrid">
+            <!-- Dynamically populated via JS -->
+          </div>
+
+          <div class="core-competencies-card">
+            <span class="core-label">CORE COMPETENCIES</span>
+            <div class="core-pills">
+              <span class="core-pill">Reliable &amp; Punctual</span>
+              <span class="core-pill">Fast Learner</span>
+              <span class="core-pill">Detail Oriented</span>
+              <span class="core-pill">Works Independently</span>
+              <span class="core-pill">Open to Feedback</span>
+              <span class="core-pill">Good Communicator</span>
+              <span class="core-pill">Time Management</span>
+              <span class="core-pill">Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: How We Work -->
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="process-header">
+          <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+            <span class="bold-word">HOW WE WILL WORK</span>
+            <span class="script-word">together</span>
+          </div>
+          <p class="process-subtitle">THE PROCESS</p>
+        </div>
+      </div> <!-- End container -->
+
+      <div class="process-grid">
+        <!-- Connector Line (Desktop Only) -->
+        <div class="process-connector"></div>
+
+        <!-- Card 01 -->
+        <div class="card card-default process-card">
+          <div class="process-number">01</div>
+          <h3 class="process-title">Discovery Call</h3>
+          <p class="process-desc">We talk through your biggest time-wasters, current tools, and what you want automated.
+            I'll send a quick intake form beforehand so we make the most of our call time.</p>
+          <div class="process-deliverable">
+            <span class="deliverable-label">Deliverable:</span> Structured Discovery Notes — your goals, pain points,
+            and current tech stack.
+          </div>
+        </div>
+
+        <!-- Card 02 -->
+        <div class="card card-default process-card">
+          <div class="process-number">02</div>
+          <h3 class="process-title">Audit</h3>
+          <p class="process-desc">I map out your current workflow to find exactly where time and money are being lost —
+            repetitive tasks, manual copy-pasting, disconnected apps.</p>
+          <div class="process-deliverable">
+            <span class="deliverable-label">Deliverable:</span> Workflow Audit Report — a clear picture of what's
+            costing you.
+          </div>
+        </div>
+
+        <!-- Card 03 -->
+        <div class="card card-default process-card">
+          <div class="process-number">03</div>
+          <h3 class="process-title">Proposal</h3>
+          <p class="process-desc">I'll show you exactly what I'll build, the tools involved, the timeline, and the price
+            — focused on the result you'll get, not just the tech.</p>
+          <div class="process-deliverable">
+            <span class="deliverable-label">Deliverable:</span> Automation Proposal with expected ROI.
+          </div>
+        </div>
+
+        <!-- Card 04 -->
+        <div class="card card-default process-card">
+          <div class="process-number">04</div>
+          <h3 class="process-title">Build the Automation</h3>
+          <p class="process-desc">I build your automation in reliable tools like Zapier, Make.com, or n8n, then test it
+            rigorously so it doesn't break once it's live.</p>
+          <div class="process-deliverable">
+            <span class="deliverable-label">Deliverable:</span> A working, tested automation, plus a screen recording
+            proving it works.
+          </div>
+        </div>
+
+        <!-- Card 05 -->
+        <div class="card card-default process-card">
+          <div class="process-number">05</div>
+          <h3 class="process-title">Documentation</h3>
+          <p class="process-desc">You get simple, visual step-by-step instructions, so you and your team feel confident
+            using the new system — no tech background needed.</p>
+          <div class="process-deliverable">
+            <span class="deliverable-label">Deliverable:</span> An easy-to-follow SOP with screenshots and
+            troubleshooting tips.
+          </div>
+        </div>
+
+        <!-- Card 06 -->
+        <div class="card card-default process-card">
+          <div class="process-number">06</div>
+          <h3 class="process-title">Handover &amp; Training</h3>
+          <p class="process-desc">I walk you through everything personally and answer your questions — no
+            link-and-disappear approach.</p>
+          <div class="process-deliverable">
+            <span class="deliverable-label">Deliverable:</span> A recorded walkthrough video plus the final SOP
+            document.
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Work & Projects -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+          <span class="bold-word">WORK</span>
+          <span class="script-word">projects</span>
+        </div>
+        <p
+          style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 48px auto;">
+          A collection of my work across virtual assistance, e-commerce support, and graphic design. Each project
+          represents real tasks and solutions delivered for clients.
+        </p>
+
+        <!-- Grid layout -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Dynamically populated via JS -->
+        </div>
+      </div> <!-- End container -->
+    </section>
+
+    <!-- Section 7: Let's Connect -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <!-- Left Side: Dark Info Card -->
+        <div class="card card-default contact-left-card">
+          <div class="dual-heading">
+            <span class="bold-word">CONNECT</span>
+            <span class="script-word">let's talk</span>
+          </div>
+
+          <p class="contact-info-desc" id="contactInfoDesc">
+            Ready to take tasks off your plate? Whether you need admin support, e-commerce help, or creative design —
+            I'm here and available to start immediately.
+          </p>
+
+          <div class="contact-email-row">
+            <div class="contact-email-label">Email Me</div>
+            <a href="mailto:hello@yourname.com" class="contact-email-value" id="contactEmailLink">hello@yourname.com</a>
+          </div>
+
+          <div style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+            <a href="assets/resume.pdf" target="_blank" class="btn btn-outline"
+              style="text-transform: uppercase; letter-spacing: 0.05em;">View Resume</a>
+          </div>
+
+          <div class="contact-socials-wrapper">
+            <span class="socials-label">Socials</span>
+            <div class="contact-social-buttons" id="contactSocialsContainer">
+              <!-- Dynamically populated via JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Cream Form Card -->
+        <div class="card card-light contact-right-card">
+          <span class="form-label-top">Send a message</span>
+
+          <div class="contact-form-divs">
+            <div class="form-group">
+              <label for="formName" class="form-field-label">Name</label>
+              <input type="text" id="formName" placeholder="Your Name" class="form-input">
+            </div>
+
+            <div class="form-group">
+              <label for="formEmail" class="form-field-label">Email</label>
+              <input type="email" id="formEmail" placeholder="your.email@example.com" class="form-input">
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage" class="form-field-label">Message</label>
+              <textarea id="formMessage" placeholder="Your Message" class="form-input"></textarea>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-submit" id="formSubmitBtn">Submit</button>
+            <div class="form-success-message" id="formSuccessMessage">Success! Message sent successfully.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container" style="border-top: 0.5px solid var(--section-border, var(--border)); padding: 32px 0;">
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+      <span style="font-size: 13px; color: var(--text-muted);" id="footerCopyright">
+        © 2026 Your Name. All rights reserved.
+      </span>
+    </div>
+  </footer>
+
+  <!-- GSAP Core CDN Import -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger Plugin CDN Import -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- JavaScript Main Module -->
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

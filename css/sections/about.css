@@ -1,0 +1,248 @@
+/* About Section - Redesign */
+.about-section {
+  padding: 80px 0;
+  background-color: var(--bg-secondary);
+}
+
+.about-new-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .about-new-grid {
+    grid-template-columns: 40fr 60fr;
+  }
+}
+
+.about-left-col, .about-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Card Overrides for About Section */
+.about-section .card {
+  padding: 32px;
+  border-radius: 20px;
+  border: var(--border-width) solid var(--border);
+}
+
+@media (max-width: 767px) {
+  .about-section .card {
+    padding: 24px;
+  }
+}
+
+.about-section .card-default {
+  background-color: var(--bg-card);
+}
+
+.about-section .card-light {
+  background-color: var(--cream);
+  border-color: var(--cream);
+  color: #0e0e0c;
+}
+html.light .about-section .card-light {
+  background-color: var(--bg-card);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+/* Header within Cards */
+.about-card-header {
+  margin-bottom: 24px;
+}
+.about-card-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 32px;
+  color: var(--cream);
+  margin-bottom: 4px;
+  letter-spacing: 0.05em;
+}
+.card-light .about-card-title {
+  color: #0e0e0c;
+}
+html.light .about-card-title {
+  color: var(--text-primary);
+}
+.about-card-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Timeline */
+.about-timeline {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 20px;
+}
+.about-timeline::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background-color: var(--border);
+}
+
+.about-timeline-item {
+  display: flex;
+  gap: 16px;
+  position: relative;
+}
+
+.about-timeline-dot {
+  width: 12px;
+  height: 12px;
+  background-color: var(--red);
+  border-radius: 50%;
+  margin-top: 5px;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.about-timeline-content {
+  flex-grow: 1;
+}
+
+.about-timeline-head, .about-edu-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.about-timeline-title, .about-edu-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--cream);
+  margin: 0;
+  line-height: 1.4;
+}
+html.light .about-timeline-title, html.light .about-edu-title {
+  color: var(--text-primary);
+}
+
+.about-timeline-subtext, .about-edu-subtext {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.about-badge {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  background-color: var(--red);
+  color: var(--cream);
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Education List */
+.about-edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-edu-item {
+  position: relative;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.about-edu-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* Identity Tags */
+.about-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.about-tag {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--cream);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+html.light .about-tag {
+  color: var(--text-primary);
+}
+
+/* Bio Content */
+.about-bio-card {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-bio-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-bio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about-bio-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0e0e0c;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+html.light .about-bio-label {
+  color: var(--text-primary);
+}
+
+.red-arrow {
+  color: var(--red);
+  font-weight: bold;
+}
+
+.about-bio-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #0e0e0c;
+  line-height: 1.7;
+  margin: 0;
+}
+html.light .about-bio-text {
+  color: var(--text-muted);
+}
+
+.card-light .bold-word {
+  color: #0e0e0c !important;
+}
+html.light .card-light .bold-word {
+  color: var(--text-primary) !important;
+}

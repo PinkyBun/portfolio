@@ -1,0 +1,88 @@
+/* All responsive overrides in one place */
+
+/* Prevent horizontal scroll globally */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* --- Mobile Breakpoint (max-width: 767px) --- */
+@media (max-width: 767px) {
+  /* Ensure all touch targets are at least 44px on mobile */
+  button, 
+  input, 
+  textarea, 
+  select, 
+  .btn, 
+  .nav-link, 
+  .theme-toggle-btn,
+  .btn-social,
+  .hamburger,
+  .project-card-link,
+  .hero-social-btn {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hamburger {
+    justify-content: space-between;
+  }
+
+  .nav-link {
+    padding: 10px 0;
+  }
+
+  /* Font scaling for mobile */
+  .hero-name-bold {
+    font-size: clamp(40px, 10vw, 48px) !important;
+  }
+  
+  .hero-name-cursive {
+    font-size: clamp(32px, 8vw, 40px) !important;
+  }
+  
+  .timeline-title {
+    font-size: 1.5rem !important;
+  }
+
+  .project-title {
+    font-size: 1.6rem !important;
+  }
+
+  /* Section padding rules */
+  section {
+    padding: 64px 6% !important;
+  }
+}
+
+/* --- Tablet Breakpoint (min-width: 768px) and (max-width: 1023px) --- */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* 2-column grid overrides for tablet */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+/* --- Desktop Breakpoint (min-width: 1024px) --- */
+@media (min-width: 1024px) {
+  /* Full layouts as described */
+}

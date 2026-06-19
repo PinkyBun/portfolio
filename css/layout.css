@@ -1,0 +1,39 @@
+/* Layout & Grid System */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  /* 1100px */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+section {
+  padding-top: 64px;
+  /* Mobile default vertical padding */
+  padding-bottom: 64px;
+  padding-left: var(--section-padding-x);
+  padding-right: var(--section-padding-x);
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Sections separated by whitespace only — no dividers or lines */
+
+/* Tablet breakpoints */
+@media (min-width: 768px) {
+  .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* Desktop breakpoints */
+@media (min-width: 1024px) {
+  .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

@@ -1,0 +1,191 @@
+/* Let's Connect Section Styles */
+.contact-section {
+  background-color: var(--bg-secondary);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 40% 60%;
+  }
+}
+
+/* Left Column: Dark Card Info */
+.contact-left-card {
+  background-color: #000000;
+  padding: 2.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+html.light .contact-left-card {
+  background-color: #0e0e0c;
+  --text-primary: #F5F5F7;
+  --text-muted: #6e6e73;
+  --border: #2a2a27;
+  --bg-page: #0e0e0c;
+  /* Fixes button hover text color */
+  color: var(--text-primary);
+}
+
+.contact-left-card .dual-heading {
+  margin-bottom: 1.5rem;
+}
+
+.contact-info-desc {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.contact-email-row {
+  margin-top: 1rem;
+}
+
+.contact-email-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--red);
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.contact-email-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.03em;
+  color: var(--text-primary);
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.contact-email-value:hover {
+  color: var(--red);
+}
+
+.contact-socials-wrapper {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.socials-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.contact-social-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Right Column: Cream Card Form */
+.contact-right-card {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  height: 100%;
+}
+
+.form-label-top {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(14, 14, 12, 0.5);
+  /* Muted dark text on cream card */
+  margin-bottom: 2rem;
+  display: block;
+}
+
+.contact-form-divs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-field-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #0e0e0c;
+  /* Dark text */
+}
+
+.form-input {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: transparent;
+  border: var(--border-width) solid var(--border);
+  /* 0.5px solid border */
+  font-size: 0.95rem;
+  color: #0e0e0c;
+  /* Dark text */
+}
+
+.form-input::placeholder {
+  color: rgba(14, 14, 12, 0.4);
+}
+
+textarea.form-input {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.btn-submit {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 1.1rem;
+}
+
+/* Form Success message */
+.form-success-message {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--red);
+  text-align: center;
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+
+  .contact-left-card,
+  .contact-right-card {
+    padding: 1.75rem;
+  }
+
+  .contact-email-value {
+    font-size: 1.5rem;
+  }
+}

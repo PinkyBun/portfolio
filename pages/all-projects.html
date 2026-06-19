@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Projects | Portfolio</title>
+  <meta name="description" content="All my projects across virtual assistance, e-commerce support, and graphic design.">
+
+  <!-- CSS Entrypoint -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="../css/sections/project-detail.css">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22 fill=%22%23C1121F%22 font-family=%22Bebas Neue, sans-serif%22 font-weight=%22bold%22>JN</text></svg>">
+
+  <!-- Anti-Flash Inline Theme Checker -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'dark';
+      document.documentElement.className = savedTheme;
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Sticky Navbar Header -->
+  <header class="navbar" id="mainNavbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="logo" id="logoLink">JN</a>
+
+      <!-- Desktop menu links -->
+      <nav class="nav-menu" id="desktopNav">
+        <a href="../index.html" class="nav-link" id="nav-hero">Home</a>
+        <a href="../index.html#about" class="nav-link" id="nav-about">About Me</a>
+        <a href="../index.html#services" class="nav-link" id="nav-services">Services</a>
+        <a href="../index.html#skills" class="nav-link" id="nav-skills">Skills</a>
+        <a href="../index.html#projects" class="nav-link active" id="nav-projects">Work</a>
+        <a href="../index.html#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <!-- Right Nav actions -->
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle light/dark theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Overlay Nav Drawer -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <nav class="mobile-overlay-links">
+      <a href="../index.html" class="nav-link" id="m-nav-hero">Home</a>
+      <a href="../index.html#about" class="nav-link" id="m-nav-about">About Me</a>
+      <a href="../index.html#services" class="nav-link" id="m-nav-services">Services</a>
+      <a href="../index.html#skills" class="nav-link" id="m-nav-skills">Skills</a>
+      <a href="../index.html#projects" class="nav-link active" id="m-nav-projects">Work</a>
+      <a href="../index.html#contact" class="nav-link" id="m-nav-contact">Contact</a>
+    </nav>
+  </div>
+
+  <main style="padding-top: 100px; min-height: 100vh;">
+    <div class="container breadcrumb-section">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a> &gt; 
+        <span class="current-page">Work</span>
+      </div>
+      <a href="../index.html" class="back-button">&larr; Back to Portfolio</a>
+    </div>
+
+    <section class="projects-section" style="background-color: transparent;">
+      <div class="container all-projects-header">
+        <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+          <span class="bold-word">WORK</span>
+          <span class="script-word">projects</span>
+        </div>
+        <p style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 48px auto;">
+          All my projects across virtual assistance, e-commerce support, and graphic design.
+        </p>
+
+        <!-- GSAP-driven Grid populated by main.js -->
+        <div class="projects-grid" id="allProjectsGrid">
+          <!-- Dynamically populated via JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container" style="border-top: 0.5px solid var(--border); padding: 32px 0;">
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+      <span style="font-size: 13px; color: var(--text-muted);" id="footerCopyright">
+        © 2026 Your Name. All rights reserved.
+      </span>
+    </div>
+  </footer>
+
+  <!-- GSAP Core CDN Import -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger Plugin CDN Import -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- JavaScript Main Module -->
+  <script type="module" src="../js/main.js"></script>
+
+
+</body>
+</html>

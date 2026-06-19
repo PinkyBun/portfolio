@@ -1,0 +1,230 @@
+/* Symmetrical Two-Column Journey Layout Styles */
+.experience-section {
+  background-color: var(--bg-secondary);
+  width: 100%;
+}
+
+.experience-container {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.experience-container .dual-heading {
+  margin-left: 0;
+}
+
+.journey-grid {
+  width: 100%;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 991px) {
+  .journey-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+.journey-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.journey-column-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  color: #F5E6D3;
+  letter-spacing: 1.5px;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+html.light .journey-column-title {
+  color: var(--text-primary);
+  border-bottom-color: rgba(0, 0, 0, 0.08);
+}
+
+.journey-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  padding-left: 2rem;
+  border-left: 1px solid rgba(245, 230, 211, 0.08);
+}
+
+html.light .journey-timeline {
+  border-left-color: rgba(14, 14, 12, 0.08);
+}
+
+/* Individual Symmetrical Cards */
+.timeline-card,
+.journey-timeline .stat-card {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  background-color: #000000 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  border: 1px solid rgba(245, 230, 211, 0.03) !important;
+  border-radius: 12px !important;
+  padding: 2rem !important;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.timeline-card:hover {
+  transform: translateY(-5px) !important;
+  background-color: #080808 !important;
+  border: 1px solid rgba(193, 18, 31, 0.3) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Timeline spine node marker */
+.timeline-node {
+  width: 8px;
+  height: 8px;
+  background-color: #C1121F;
+  border-radius: 50%;
+  position: absolute;
+  left: -25px;
+  top: 28px;
+  z-index: 5;
+  box-shadow: 0 0 10px rgba(193, 18, 31, 0.4);
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.timeline-card:hover .timeline-node {
+  transform: scale(1.4);
+}
+
+/* Date Tags styling */
+.timeline-date {
+  color: #C1121F !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  margin-bottom: 0.5rem !important;
+  letter-spacing: 1px !important;
+  opacity: 1 !important;
+}
+
+/* Card Titles styling */
+.timeline-title {
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 1.8rem !important;
+  color: #F5E6D3 !important;
+  letter-spacing: 1px !important;
+  margin-bottom: 0.25rem !important;
+  line-height: 1.2 !important;
+  opacity: 1 !important;
+}
+
+/* Card Subtitles styling */
+.timeline-subtitle {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.9rem !important;
+  color: #F5E6D3 !important;
+  opacity: 0.85 !important;
+  margin-bottom: 1rem !important;
+  line-height: 1.6 !important;
+}
+
+/* Remove bottom margin if no bullet points exist (Education cards) */
+.timeline-card:not(:has(.timeline-bullets)) .timeline-subtitle {
+  margin-bottom: 0 !important;
+}
+
+/* Experience Bullet Points styling */
+.timeline-bullets {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.timeline-bullet {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.9rem !important;
+  color: #F5E6D3 !important;
+  opacity: 0.85 !important;
+  line-height: 1.6 !important;
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.timeline-bullet::before {
+  content: "•";
+  color: #C1121F;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+/* Tighten first timeline card top padding and align node */
+.journey-timeline .timeline-card:first-child {
+  padding-top: 1.5rem !important;
+}
+
+.journey-timeline .timeline-card:first-child .timeline-node {
+  top: 20px !important;
+}
+
+/* ===== Light Mode – Journey Timeline Cards ===== */
+html.light .timeline-card,
+html.light .journey-timeline .stat-card {
+  background-color: #F5E6D3 !important;
+  border: 1px solid rgba(14, 14, 12, 0.1) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+html.light .timeline-card:hover {
+  background-color: #efe0cc !important;
+  border: 1px solid rgba(193, 18, 31, 0.25) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Titles – dark on cream */
+html.light .timeline-title {
+  color: #0e0e0c !important;
+  opacity: 1 !important;
+}
+
+/* Subtitles & descriptions – dark on cream */
+html.light .timeline-subtitle {
+  color: #0e0e0c !important;
+  opacity: 0.85 !important;
+}
+
+/* Bullet text – dark on cream */
+html.light .timeline-bullet {
+  color: #0e0e0c !important;
+  opacity: 0.85 !important;
+}
+
+/* Date tags – keep deep red */
+html.light .timeline-date {
+  color: #C1121F !important;
+  opacity: 1 !important;
+}
+
+/* Bullet dot marker – keep red in light mode */
+html.light .timeline-bullet::before {
+  color: #C1121F;
+}

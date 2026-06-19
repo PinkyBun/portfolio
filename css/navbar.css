@@ -1,0 +1,224 @@
+/* Navbar Styles */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  padding: 1rem 6%;
+  box-sizing: border-box;
+  background-color: #000000;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+html.light .navbar {
+  background-color: #ffffff;
+}
+
+/* Background on scroll */
+.navbar.scrolled {
+  border-bottom-color: var(--border);
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Logo "JN": var(--cream) dark / var(--text-primary) light */
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  color: var(--cream);
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+html.light .logo {
+  color: var(--text-primary);
+}
+
+/* Center Links (Desktop) */
+.nav-menu {
+  display: none;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.nav-link.active {
+  color: var(--red) !important;
+}
+
+/* Right side actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Theme Toggle Button — primary right-side action */
+.theme-toggle-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream);
+  font-size: 1.3rem;
+  padding: 8px;
+  border-radius: 50%;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+html.light .theme-toggle-btn {
+  color: var(--text-primary);
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.15);
+}
+
+/* SVG icon sizing inside toggle */
+.theme-toggle-btn svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+/* Toggle displays sun or moon */
+.theme-toggle-btn .sun-icon {
+  display: none;
+}
+
+.theme-toggle-btn .moon-icon {
+  display: block;
+}
+
+html.light .theme-toggle-btn .sun-icon {
+  display: block;
+}
+
+html.light .theme-toggle-btn .moon-icon {
+  display: none;
+}
+
+/* Desktop layout styles */
+@media (min-width: 768px) {
+  .nav-menu {
+    display: flex;
+  }
+}
+
+/* --- Mobile Menu Drawer --- */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  z-index: 1100;
+  font-size: 20px;
+  width: 44px;
+  height: 44px;
+  transition: transform 0.3s ease;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--cream);
+  margin: 3px 0;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+html.light .hamburger span {
+  background-color: var(--text-primary);
+}
+
+.hamburger .close-icon {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+}
+
+/* Full Screen Mobile Menu Overlay */
+.mobile-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--bg-page);
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.mobile-overlay-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.mobile-overlay-links .nav-link {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.mobile-overlay-links .nav-link.active {
+  color: var(--red) !important;
+}
+
+/* Hamburger Animation & Mobile Menu Active state */
+body.menu-open .mobile-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.menu-open .hamburger .hamburger-icon {
+  display: none;
+}
+
+body.menu-open .hamburger .close-icon {
+  display: block;
+}
+
+body.menu-open {
+  overflow: hidden;
+  /* Lock scroll when menu open */
+}

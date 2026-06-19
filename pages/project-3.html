@@ -69,6 +69,8 @@
   </header>
 
   <div class="mobile-overlay" id="mobileOverlay">
+    <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu"><i
+        class="fa-solid fa-xmark"></i></button>
     <nav class="mobile-overlay-links">
       <a href="../index.html" class="nav-link" id="m-nav-hero">Home</a>
       <a href="../index.html#about" class="nav-link" id="m-nav-about">About Me</a>
@@ -83,8 +85,8 @@
   <main class="project-detail-main">
     <div class="container breadcrumb-section">
       <div class="breadcrumb">
-        <a href="../index.html">Home</a> &gt; 
-        <a href="../index.html#projects">Work</a> &gt; 
+        <a href="../index.html">Home</a> &gt;
+        <a href="../index.html#projects">Work</a> &gt;
         <span class="current-page">Brand Identity Design</span>
       </div>
       <a href="../index.html#projects" class="back-button">&larr; Back to Work</a>
@@ -92,15 +94,19 @@
 
     <div class="container project-hero">
       <h1 class="project-headline">Brand Identity Design</h1>
-      
+
       <div class="project-metadata-grid">
+        <hr class="project-divider">
         <div class="metadata-col">
           <span class="metadata-label">Category</span>
           <span class="metadata-value">Graphic Design & Branding</span>
         </div>
         <div class="metadata-col">
           <span class="metadata-label">Tools Used</span>
-          <span class="metadata-value">Canva, Illustrator</span>
+          <div class="tools-pills-container">
+            <span class="tool-pill">Canva</span>
+            <span class="tool-pill">Illustrator</span>
+          </div>
         </div>
         <div class="metadata-col">
           <span class="metadata-label">Year</span>
@@ -116,7 +122,7 @@
         <div class="slide slide-2"></div>
         <div class="slide slide-3"></div>
       </div>
-      
+
       <button class="slider-btn slider-prev"><i class="fa-solid fa-arrow-left"></i></button>
       <button class="slider-btn slider-next"><i class="fa-solid fa-arrow-right"></i></button>
 
@@ -132,22 +138,26 @@
       <div class="project-content">
         <div class="content-section">
           <h2 class="section-title">Project Overview</h2>
-          <p>Created a complete brand identity package including logo, color palette, typography, and social media graphics using Canva.</p>
+          <p>Created a complete brand identity package including logo, color palette, typography, and social media
+            graphics using Canva.</p>
         </div>
-        
+
         <div class="content-section">
           <h2 class="section-title">The Challenge</h2>
-          <p>The client was launching a new lifestyle brand and needed a modern, fresh visual identity that stood out from the typical corporate look.</p>
+          <p>The client was launching a new lifestyle brand and needed a modern, fresh visual identity that stood out
+            from the typical corporate look.</p>
         </div>
 
         <div class="content-section">
           <h2 class="section-title">My Approach</h2>
-          <p>I started with moodboards to pinpoint the desired aesthetic, then iterated on logo concepts. We refined the chosen design and built out a comprehensive brand kit in Canva.</p>
+          <p>I started with moodboards to pinpoint the desired aesthetic, then iterated on logo concepts. We refined the
+            chosen design and built out a comprehensive brand kit in Canva.</p>
         </div>
 
         <div class="content-section">
           <h2 class="section-title">Results</h2>
-          <p>Delivered a cohesive brand identity that allowed the client to immediately launch their marketing campaigns with high-quality, recognizable visuals.</p>
+          <p>Delivered a cohesive brand identity that allowed the client to immediately launch their marketing campaigns
+            with high-quality, recognizable visuals.</p>
         </div>
       </div>
 
@@ -160,7 +170,10 @@
           </div>
           <div class="info-row">
             <span class="info-label">Tools Used</span>
-            <span class="info-value">Canva, Adobe Illustrator</span>
+            <div class="tools-pills-container">
+              <span class="tool-pill">Canva</span>
+              <span class="tool-pill">Adobe Illustrator</span>
+            </div>
           </div>
           <div class="info-row">
             <span class="info-label">Category</span>
@@ -172,9 +185,9 @@
           </div>
           <div class="info-row">
             <span class="info-label">Status</span>
-            <span class="info-value">Completed</span>
+            <span class="info-value status-value"><span class="status-dot completed"></span>Completed</span>
           </div>
-          
+
           <a href="#" class="btn btn-primary view-live-btn">View Live Project</a>
         </div>
       </div>
@@ -194,82 +207,14 @@
   <footer class="container" style="border-top: 0.5px solid var(--border); padding: 32px 0;">
     <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
       <span style="font-size: 13px; color: var(--text-muted);" id="footerCopyright">
-        © 2026 Your Name. All rights reserved.
+        © 2026 Jasmine Nalda. All rights reserved.
       </span>
     </div>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const slides = document.querySelectorAll('.slide');
-      const dots = document.querySelectorAll('.dot');
-      const prevBtn = document.querySelector('.slider-prev');
-      const nextBtn = document.querySelector('.slider-next');
-      let currentSlide = 0;
-      let slideInterval;
-
-      function goToSlide(index) {
-        slides[currentSlide].classList.remove('active');
-        dots[currentSlide].classList.remove('active');
-        currentSlide = (index + slides.length) % slides.length;
-        slides[currentSlide].classList.add('active');
-        dots[currentSlide].classList.add('active');
-      }
-
-      function nextSlide() {
-        goToSlide(currentSlide + 1);
-      }
-
-      function prevSlide() {
-        goToSlide(currentSlide - 1);
-      }
-
-      function startSlider() {
-        slideInterval = setInterval(nextSlide, 4000);
-      }
-
-      function stopSlider() {
-        clearInterval(slideInterval);
-      }
-
-      if (prevBtn && nextBtn) {
-        prevBtn.addEventListener('click', () => {
-          prevSlide();
-          stopSlider();
-          startSlider();
-        });
-        
-        nextBtn.addEventListener('click', () => {
-          nextSlide();
-          stopSlider();
-          startSlider();
-        });
-      }
-
-      dots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-          goToSlide(index);
-          stopSlider();
-          startSlider();
-        });
-      });
-
-      startSlider();
-      
-      const themeToggle = document.getElementById('themeToggle');
-      if (themeToggle) {
-        themeToggle.addEventListener('click', () => {
-          const current = document.documentElement.classList.contains('light') ? 'light' : 'dark';
-          const next = current === 'light' ? 'dark' : 'light';
-          document.documentElement.classList.remove(current);
-          document.documentElement.classList.add(next);
-          localStorage.setItem('theme', next);
-        });
-      }
-    });
-  </script>
+  <script type="module" src="../js/project.js"></script>
 </body>
+
 </html>

@@ -9,7 +9,8 @@
   padding-bottom: 40px;
   width: 100%;
   overflow: hidden;
-  background-color: #000000; /* Pure black in dark mode */
+  background-color: #000000;
+  /* Pure black in dark mode */
 }
 
 /* Light mode background override */
@@ -282,8 +283,9 @@ html.light .hero-btn-outline:hover {
 /* --- Mobile Breakpoint (max-width: 767px) --- */
 @media (max-width: 767px) {
   .hero-section {
-    padding-top: 100px;
+    padding-top: 220px; 
     padding-bottom: 60px;
+    align-items: flex-start;
   }
 
   .hero-container {
@@ -319,6 +321,7 @@ html.light .hero-btn-outline:hover {
 
   .hero-right {
     order: -1;
+    margin-top: 40px;
     /* Photo placeholder on top */
   }
 

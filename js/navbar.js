@@ -27,6 +27,13 @@ export function initNavbar() {
       document.body.classList.toggle('menu-open');
     });
 
+    const sidebarCloseBtn = document.getElementById('sidebarCloseBtn');
+    if (sidebarCloseBtn) {
+      sidebarCloseBtn.addEventListener('click', () => {
+        document.body.classList.remove('menu-open');
+      });
+    }
+
     // Close menu when clicking on any mobile nav links
     const mobileLinks = mobileOverlay.querySelectorAll('.nav-link');
     mobileLinks.forEach(link => {

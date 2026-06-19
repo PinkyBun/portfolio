@@ -74,6 +74,9 @@
 
   <!-- Mobile Fullscreen Overlay Nav Drawer -->
   <div class="mobile-overlay" id="mobileOverlay">
+    <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
     <nav class="mobile-overlay-links">
       <a href="../index.html" class="nav-link" id="m-nav-hero">Home</a>
       <a href="../index.html#about" class="nav-link" id="m-nav-about">About Me</a>
@@ -89,8 +92,8 @@
     <!-- Breadcrumb & Back Button -->
     <div class="container breadcrumb-section">
       <div class="breadcrumb">
-        <a href="../index.html">Home</a> &gt; 
-        <a href="../index.html#projects">Work</a> &gt; 
+        <a href="../index.html">Home</a> &gt;
+        <a href="../index.html#projects">Work</a> &gt;
         <span class="current-page">Project Name</span>
       </div>
       <a href="../index.html#projects" class="back-button">&larr; Back to Work</a>
@@ -99,7 +102,7 @@
     <!-- Project Hero -->
     <div class="container project-hero">
       <h1 class="project-headline">Project Name</h1>
-      
+      <hr class="project-divider">
       <div class="project-metadata-grid">
         <div class="metadata-col">
           <span class="metadata-label">Category</span>
@@ -107,7 +110,10 @@
         </div>
         <div class="metadata-col">
           <span class="metadata-label">Tools Used</span>
-          <span class="metadata-value">Tool 1, Tool 2</span>
+          <div class="tools-pills-container">
+            <span class="tool-pill">Tool 1</span>
+            <span class="tool-pill">Tool 2</span>
+          </div>
         </div>
         <div class="metadata-col">
           <span class="metadata-label">Year</span>
@@ -124,7 +130,7 @@
         <div class="slide slide-2"></div>
         <div class="slide slide-3"></div>
       </div>
-      
+
       <!-- Arrow Navigation -->
       <button class="slider-btn slider-prev"><i class="fa-solid fa-arrow-left"></i></button>
       <button class="slider-btn slider-next"><i class="fa-solid fa-arrow-right"></i></button>
@@ -143,17 +149,20 @@
       <div class="project-content">
         <div class="content-section">
           <h2 class="section-title">Project Overview</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
         </div>
-        
+
         <div class="content-section">
           <h2 class="section-title">The Challenge</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua.</p>
         </div>
 
         <div class="content-section">
           <h2 class="section-title">My Approach</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam.</p>
         </div>
 
         <div class="content-section">
@@ -171,7 +180,10 @@
           </div>
           <div class="info-row">
             <span class="info-label">Tools Used</span>
-            <span class="info-value">Figma, Notion</span>
+            <div class="tools-pills-container">
+              <span class="tool-pill">Figma</span>
+              <span class="tool-pill">Notion</span>
+            </div>
           </div>
           <div class="info-row">
             <span class="info-label">Category</span>
@@ -183,9 +195,9 @@
           </div>
           <div class="info-row">
             <span class="info-label">Status</span>
-            <span class="info-value">Completed</span>
+            <span class="info-value status-value"><span class="status-dot completed"></span>Completed</span>
           </div>
-          
+
           <a href="#" class="btn btn-primary view-live-btn">View Live Project</a>
         </div>
       </div>
@@ -207,7 +219,7 @@
   <footer class="container" style="border-top: 0.5px solid var(--border); padding: 32px 0;">
     <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
       <span style="font-size: 13px; color: var(--text-muted);" id="footerCopyright">
-        © 2026 Your Name. All rights reserved.
+        © 2026 Jasmine Nalda. All rights reserved.
       </span>
     </div>
   </footer>
@@ -217,77 +229,7 @@
   <!-- GSAP ScrollTrigger Plugin CDN Import -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-  <!-- JS specific for slider -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const slides = document.querySelectorAll('.slide');
-      const dots = document.querySelectorAll('.dot');
-      const prevBtn = document.querySelector('.slider-prev');
-      const nextBtn = document.querySelector('.slider-next');
-      let currentSlide = 0;
-      let slideInterval;
-
-      function goToSlide(index) {
-        slides[currentSlide].classList.remove('active');
-        dots[currentSlide].classList.remove('active');
-        currentSlide = (index + slides.length) % slides.length;
-        slides[currentSlide].classList.add('active');
-        dots[currentSlide].classList.add('active');
-      }
-
-      function nextSlide() {
-        goToSlide(currentSlide + 1);
-      }
-
-      function prevSlide() {
-        goToSlide(currentSlide - 1);
-      }
-
-      function startSlider() {
-        slideInterval = setInterval(nextSlide, 4000);
-      }
-
-      function stopSlider() {
-        clearInterval(slideInterval);
-      }
-
-      if (prevBtn && nextBtn) {
-        prevBtn.addEventListener('click', () => {
-          prevSlide();
-          stopSlider();
-          startSlider();
-        });
-        
-        nextBtn.addEventListener('click', () => {
-          nextSlide();
-          stopSlider();
-          startSlider();
-        });
-      }
-
-      dots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-          goToSlide(index);
-          stopSlider();
-          startSlider();
-        });
-      });
-
-      startSlider();
-      
-      // Theme Toggle logic for this page
-      const themeToggle = document.getElementById('themeToggle');
-      if (themeToggle) {
-        themeToggle.addEventListener('click', () => {
-          const current = document.documentElement.classList.contains('light') ? 'light' : 'dark';
-          const next = current === 'light' ? 'dark' : 'light';
-          document.documentElement.classList.remove(current);
-          document.documentElement.classList.add(next);
-          localStorage.setItem('theme', next);
-        });
-      }
-    });
-  </script>
+  <script type="module" src="../js/project.js"></script>
 </body>
 
 </html>

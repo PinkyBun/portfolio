@@ -67,7 +67,7 @@ html.light .logo {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 0.2rem;
 }
 
 /* Theme Toggle Button — primary right-side action */
@@ -138,8 +138,9 @@ html.light .theme-toggle-btn .moon-icon {
   cursor: pointer;
   z-index: 1100;
   font-size: 20px;
-  width: 44px;
-  height: 44px;
+  width: auto;
+  height: auto;
+  padding: 8px;
   transition: transform 0.3s ease;
 }
 
@@ -148,7 +149,7 @@ html.light .theme-toggle-btn .moon-icon {
   width: 22px;
   height: 2px;
   background-color: var(--cream);
-  margin: 3px 0;
+  margin: 4px 0;
   border-radius: 2px;
   transition: all 0.3s ease;
 }
@@ -167,35 +168,59 @@ html.light .hamburger span {
   }
 }
 
-/* Full Screen Mobile Menu Overlay */
+/* Sidebar Close Button */
+.sidebar-close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 28px;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.3s ease, color 0.3s ease;
+  z-index: 1060;
+}
+
+.sidebar-close-btn:hover {
+  transform: scale(1.15);
+  color: var(--red);
+}
+
+/* Sidebar Mobile Menu */
 .mobile-overlay {
   position: fixed;
   top: 0;
-  left: 0;
-  width: 100%;
+  right: -100%;
+  left: auto;
+  width: 50%;
   height: 100vh;
   background-color: var(--bg-page);
+  border-left: 1px solid var(--border);
   z-index: 1050;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 100px 2rem 2rem 2rem;
   gap: 2rem;
-  opacity: 0;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.5);
   visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  transition: right 0.3s ease, visibility 0.3s ease;
 }
 
 .mobile-overlay-links {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 2rem;
+  align-items: flex-start;
+  gap: 1.5rem;
+  width: 100%;
 }
 
 .mobile-overlay-links .nav-link {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 2.5rem;
+  font-size: 1.20rem;
   letter-spacing: 0.05em;
   color: var(--text-muted);
 }
@@ -206,16 +231,21 @@ html.light .hamburger span {
 
 /* Hamburger Animation & Mobile Menu Active state */
 body.menu-open .mobile-overlay {
-  opacity: 1;
+  right: 0;
   visibility: visible;
 }
 
-body.menu-open .hamburger .hamburger-icon {
-  display: none;
+/* Animate hamburger into an 'X' */
+body.menu-open .hamburger span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
 }
 
-body.menu-open .hamburger .close-icon {
-  display: block;
+body.menu-open .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+body.menu-open .hamburger span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
 }
 
 body.menu-open {

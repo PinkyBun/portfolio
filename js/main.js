@@ -22,6 +22,8 @@ const init = () => {
   initScrollProgress();
   initCounter();
   initForm();
+  initLightbox();
+  initCertCarousel();
 
   // Wait for full window load (including fonts/CDNs) before running animations
   if (document.readyState === 'complete') {
@@ -181,6 +183,20 @@ function injectPortfolioData() {
     projectsGrid.innerHTML = visibleProjectsHTML + viewMoreCardHTML;
   }
 
+  // --- Project Filters interaction ---
+  const projectFilters = document.getElementById('projectFilters');
+  if (projectFilters) {
+    const filterBtns = projectFilters.querySelectorAll('.filter-btn');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all
+        filterBtns.forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+      });
+    });
+  }
+
   if (allProjectsGrid) {
     let allProjectsHTML = '';
     data.projects.forEach((project) => {
@@ -252,4 +268,98 @@ function injectPortfolioData() {
   // --- Footer Copyright ---
   const footerCopyright = document.getElementById('footerCopyright');
   if (footerCopyright) footerCopyright.textContent = data.personal.copyright;
+}
+
+function initLightbox() {
+  const lightbox = document.getElementById('certLightbox');
+  const closeBtn = document.getElementById('certLightboxClose');
+  const triggers = document.querySelectorAll('.cert-badge-trigger');
+
+  if (!lightbox || !closeBtn || triggers.length === 0) return;
+
+  const closeLightbox = () => {
+    lightbox.classList.remove('active');
+  };
+
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      lightbox.classList.add('active');
+    });
+  });
+
+  closeBtn.addEventListener('click', closeLightbox);
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) {
+      closeLightbox();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+      closeLightbox();
+    }
+  });
+}
+
+function initCertCarousel() {
+  const carousel = document.querySelector('.cert-carousel');
+  const dots = document.querySelectorAll('.cert-dot');
+
+  if (!carousel || dots.length === 0) return;
+
+  carousel.addEventListener('scroll', () => {
+    // Calculate which card is currently most visible
+    const scrollLeft = carousel.scrollLeft;
+    const cardWidth = carousel.querySelector('.cert-card').offsetWidth;
+    const gap = 20; // from CSS gap: 20px
+    const index = Math.round(scrollLeft / (cardWidth + gap));
+
+    dots.forEach((dot, i) => {
+      if (i === index) {
+        dot.classList.add('active');
+      } else {
+        dot.classList.remove('active');
+      }
+    });
+  });
+
+  // Optional: Make dots clickable to scroll to card
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      const cardWidth = carousel.querySelector('.cert-card').offsetWidth;
+      const gap = 20;
+      carousel.scrollTo({
+        left: i * (cardWidth + gap),
+        behavior: 'smooth'
+      });
+    });
+  });
+
+  // Prev / Next button functionality
+  const prevBtn = document.getElementById('certPrevBtn');
+  const nextBtn = document.getElementById('certNextBtn');
+
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+      const cardWidth = carousel.querySelector('.cert-card').offsetWidth;
+      const gap = 20;
+      carousel.scrollBy({
+        left: -(cardWidth + gap),
+        behavior: 'smooth'
+      });
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      const cardWidth = carousel.querySelector('.cert-card').offsetWidth;
+      const gap = 20;
+      carousel.scrollBy({
+        left: (cardWidth + gap),
+        behavior: 'smooth'
+      });
+    });
+  }
 }

@@ -249,10 +249,21 @@ html.light .hero-btn-outline:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 20px 80px rgba(193, 18, 31, 0.12);
   position: relative;
   overflow: hidden;
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease;
+  animation: hero-glow 5s infinite alternate ease-in-out;
+}
+
+@keyframes hero-glow {
+  0% {
+    border-color: var(--red);
+    box-shadow: 0 0 20px rgba(193, 18, 31, 0.4);
+  }
+  100% {
+    border-color: #C4A882;
+    box-shadow: 0 0 40px rgba(196, 168, 130, 0.6);
+  }
 }
 
 .hero-image-placeholder:hover {
@@ -283,7 +294,7 @@ html.light .hero-btn-outline:hover {
 /* --- Mobile Breakpoint (max-width: 767px) --- */
 @media (max-width: 767px) {
   .hero-section {
-    padding-top: 220px; 
+    padding-top: 220px;
     padding-bottom: 60px;
     align-items: flex-start;
   }

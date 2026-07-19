@@ -101,9 +101,18 @@
           <span class="script-word">projects</span>
         </div>
         <p
-          style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 48px auto;">
+          style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 32px auto;">
           All my projects across virtual assistance, e-commerce support, and graphic design.
         </p>
+
+        <!-- Project Filters -->
+        <div class="project-filters" id="projectFilters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="n8n"><i class="fa-solid fa-diagram-project filter-icon" style="color: #EA4B71;"></i> n8n</button>
+          <button class="filter-btn" data-filter="zapier"><i class="fa-solid fa-bolt filter-icon" style="color: #FF4A00;"></i> Zapier</button>
+          <button class="filter-btn" data-filter="make"><i class="fa-solid fa-network-wired filter-icon" style="color: #A621FF;"></i> Make</button>
+          <button class="filter-btn" data-filter="gohighlevel"><i class="fa-solid fa-rocket filter-icon" style="color: #0088CC;"></i> GoHighLevel</button>
+        </div>
 
         <!-- GSAP-driven Grid populated by main.js -->
         <div class="projects-grid" id="allProjectsGrid">

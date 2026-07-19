@@ -128,3 +128,50 @@
 .form-group textarea:focus {
   border-color: var(--red) !important;
 }
+
+/* --- Techy Button Micro-Interactions --- */
+.hero-btn-filled, .btn-primary, .hero-btn-outline, .btn-outline {
+  position: relative;
+  overflow: hidden;
+  /* Add scale/translate to transition */
+}
+
+.hero-btn-filled:hover, .btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 15px rgba(193, 18, 31, 0.6);
+}
+
+.hero-btn-filled::after, .btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%);
+  transform: skewX(-25deg);
+}
+
+.hero-btn-filled:hover::after, .btn-primary:hover::after {
+  animation: techGlint 0.6s ease-out forwards;
+}
+
+@keyframes techGlint {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}
+
+.hero-btn-outline:hover, .btn-outline:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 15px rgba(245, 230, 211, 0.3);
+}
+
+html.light .hero-btn-outline:hover, html.light .btn-outline:hover {
+  box-shadow: 0 0 15px rgba(14, 14, 12, 0.3);
+}
+
+/* --- Improved Social Icons Hover --- */
+.hero-social-btn:hover, .btn-social:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 5px 15px rgba(193, 18, 31, 0.4);
+}

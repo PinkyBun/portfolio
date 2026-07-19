@@ -1,6 +1,6 @@
 /* Skills & Expertise Section Styles */
 .skills-section {
-  background-color: var(--bg-secondary);
+  background-color: transparent;
 }
 
 .skills-grid {
@@ -40,6 +40,19 @@
   letter-spacing: 0.05em;
   color: var(--text-primary);
   margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  border-left: 3px solid var(--red);
+  padding-left: 10px;
+}
+
+.skills-group-title::before {
+  font-family: 'Inter', monospace;
+  color: var(--red);
+  letter-spacing: 0.2em;
+  font-size: 0.7em;
+  margin-right: 8px;
+  transform: translateY(-1px);
 }
 
 .skills-pills {
@@ -169,6 +182,7 @@ html.light .bento-grid .tool-box:nth-child(7) {
   background-color: #ffffff;
   border-color: #ffffff;
 }
+
 .bento-grid .tool-box:nth-child(7) .tool-icon {
   color: var(--red);
 }
@@ -246,11 +260,13 @@ html.light .core-competencies-card {
     min-height: 120px;
   }
 
-  .tool-icon, .tool-box-featured .tool-icon {
+  .tool-icon,
+  .tool-box-featured .tool-icon {
     font-size: 24px;
   }
 
-  .tool-name, .tool-box-featured .tool-name {
+  .tool-name,
+  .tool-box-featured .tool-name {
     font-size: 0.65rem;
     word-break: break-word;
     line-height: 1.2;

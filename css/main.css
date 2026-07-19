@@ -15,12 +15,14 @@
 @import url('sections/skills.css');
 @import url('sections/process.css');
 @import url('sections/projects.css');
+@import url('sections/testimonials.css');
 @import url('sections/contact.css');
 
 /* Interactive Elements */
 @import url('scrollprogress.css');
 @import url('animations.css');
 @import url('theme.css');
+@import url('components/background-blobs.css');
 
 /* Media Queries Override */
 @import url('responsive.css');

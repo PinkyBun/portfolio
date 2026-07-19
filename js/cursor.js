@@ -9,11 +9,11 @@ export function initCursor() {
   window.addEventListener('mousemove', (e) => {
     const x = e.clientX;
     const y = e.clientY;
-    
+
     // Instantly set position. Lag is achieved on outline via CSS transitions in cursor.css
     dot.style.left = `${x}px`;
     dot.style.top = `${y}px`;
-    
+
     outline.style.left = `${x}px`;
     outline.style.top = `${y}px`;
   });

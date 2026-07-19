@@ -20,13 +20,25 @@
   <!-- Anti-Flash Inline Theme Checker -->
   <script>
     (function () {
-      const savedTheme = localStorage.getItem('theme') || 'dark';
+      const savedTheme = localStorage.getItem('theme') || 'light';
       document.documentElement.className = savedTheme;
     })();
   </script>
 </head>
 
 <body>
+  <!-- Subtle Animated Background -->
+  <div class="bg-texture-overlay"></div>
+  <div class="bg-blobs-container">
+    <div class="bg-blob blob-red-1"></div>
+    <div class="bg-blob blob-tan-1"></div>
+    <div class="bg-blob blob-cream-1"></div>
+    <div class="bg-blob blob-red-2"></div>
+    <div class="bg-blob blob-tan-2"></div>
+    <div class="bg-blob blob-dark-1"></div>
+    <div class="bg-blob blob-red-3"></div>
+    <div class="bg-blob blob-tan-3"></div>
+  </div>
 
   <!-- Scroll Progress Bar -->
   <div class="scroll-progress-container">
@@ -43,11 +55,12 @@
       <!-- Desktop menu links -->
       <nav class="nav-menu" id="desktopNav">
         <a href="#hero" class="nav-link active" id="nav-hero">Home</a>
-        <a href="#about" class="nav-link" id="nav-about">About Me</a>
+        <!-- <a href="#about" class="nav-link" id="nav-about">About Me</a> -->
 
         <a href="#services" class="nav-link" id="nav-services">Services</a>
         <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
         <a href="#projects" class="nav-link" id="nav-projects">Work</a>
+        <a href="#certifications" class="nav-link" id="nav-certifications">Certifications</a>
         <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
       </nav>
 
@@ -90,11 +103,12 @@
     </button>
     <nav class="mobile-overlay-links">
       <a href="#hero" class="nav-link active" id="m-nav-hero">Home</a>
-      <a href="#about" class="nav-link" id="m-nav-about">About Me</a>
+      <!-- <a href="#about" class="nav-link" id="m-nav-about">About Me</a> -->
 
       <a href="#services" class="nav-link" id="m-nav-services">Services</a>
       <a href="#skills" class="nav-link" id="m-nav-skills">Skills</a>
       <a href="#projects" class="nav-link" id="m-nav-projects">Work</a>
+      <a href="#certifications" class="nav-link" id="m-nav-certifications">Certifications</a>
       <a href="#contact" class="nav-link" id="m-nav-contact">Contact</a>
     </nav>
   </div>
@@ -162,7 +176,7 @@
     </section>
 
     <!-- Section 2: About Me -->
-    <section class="about-section" id="about">
+    <section class="about-section" id="about" style="display: none;">
       <div class="container about-new-grid">
         <!-- LEFT COLUMN -->
         <div class="about-left-col">
@@ -452,18 +466,279 @@
           <span class="script-word">projects</span>
         </div>
         <p
-          style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 48px auto;">
+          style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 32px auto;">
           A collection of my work across virtual assistance, e-commerce support, and graphic design. Each project
           represents real tasks and solutions delivered for clients.
         </p>
+
+
 
         <!-- Grid layout -->
         <div class="projects-grid" id="projectsGrid">
           <!-- Dynamically populated via JS -->
         </div>
+    </section>
+
+    <!-- Section 6.5: Certifications -->
+    <section class="projects-section certifications-section" id="certifications">
+      <div class="container">
+        <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+          <span class="bold-word">CERTIFICATIONS</span>
+          <span class="script-word">achievements</span>
+        </div>
+        <p
+          style="font-family: 'Inter', sans-serif; font-size: 15px; color: var(--text-muted); text-align: center; line-height: 1.7; max-width: 600px; margin: 48px auto 48px auto;">
+          Continuous learning and skill development to provide better services and stay updated with industry standards.
+        </p>
+
+        <!-- Carousel Layout Container -->
+        <div class="cert-carousel-wrapper" style="position: relative;">
+          <button class="cert-nav-btn cert-prev" id="certPrevBtn" aria-label="Previous">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div class="cert-carousel">
+            <!-- Card 1: Dark -->
+            <div class="project-card proj-dark cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 2: Red -->
+            <div class="project-card proj-red cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 3: Cream -->
+            <div class="project-card proj-cream cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 4: Dark -->
+            <div class="project-card proj-dark cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 5: Red -->
+            <div class="project-card proj-red cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 6: Cream -->
+            <div class="project-card proj-cream cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 7: Dark -->
+            <div class="project-card proj-dark cert-card">
+              <div class="card-image cert-badge-trigger">
+                <span>[Badge Placeholder]</span>
+              </div>
+              <a href="#" class="project-card-link" style="cursor: default;">
+                <div class="project-card-body">
+                  <span class="project-category">[Month Year]</span>
+                  <h3 class="project-title">[Certification Name]</h3>
+                  <p class="project-desc">Issued by: [Issuer Name]</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <button class="cert-nav-btn cert-next" id="certNextBtn" aria-label="Next">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+          <!-- Scroll Indicators -->
+          <div class="cert-carousel-indicators" id="certIndicators">
+            <span class="cert-dot active"></span>
+            <span class="cert-dot"></span>
+            <span class="cert-dot"></span>
+            <span class="cert-dot"></span>
+            <span class="cert-dot"></span>
+            <span class="cert-dot"></span>
+            <span class="cert-dot"></span>
+          </div>
+        </div>
       </div> <!-- End container -->
     </section>
 
+    <!-- Section 6.75: Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <span class="testimonial-label">// CLIENT FEEDBACK</span>
+        <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+          <span class="bold-word">TESTIMONIALS</span>
+          <span class="script-word">praise</span>
+        </div>
+
+        <div class="testimonial-carousel-wrapper">
+          <div class="testimonial-carousel">
+            <!-- Card 1 -->
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"Jasmine was incredibly helpful in organizing our messy e-commerce inventory.
+                Her attention to detail saved us hours of work every week!"</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">JD</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">John Doe</span>
+                  <span class="testimonial-role">E-commerce Owner</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="testimonial-card" style="border-color: var(--red);">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"Her designs for our social media campaign were top-notch. She really
+                understood our brand's vibe right from the start."</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">SM</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">Sarah Miller</span>
+                  <span class="testimonial-role">Marketing Director</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="testimonial-card" style="border-color: #C4A882;">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"A highly reliable virtual assistant. Always punctual, very proactive, and a
+                super fast learner. Highly recommended."</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">AL</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">Alex Lee</span>
+                  <span class="testimonial-role">Startup Founder</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"Great communication and problem-solving skills. The data entry work was
+                flawless and completed well before the deadline."</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">MR</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">Maria Rodriguez</span>
+                  <span class="testimonial-role">Operations Manager</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"Her designs for our social media campaign were top-notch. She really
+                understood our brand's vibe right from the start."</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">SM</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">Sarah Miller</span>
+                  <span class="testimonial-role">Marketing Director</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="testimonial-card" style="border-color: var(--red);">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"A highly reliable virtual assistant. Always punctual, very proactive, and a
+                super fast learner. Highly recommended."</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">AL</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">Alex Lee</span>
+                  <span class="testimonial-role">Startup Founder</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="testimonial-card" style="border-color: #C4A882;">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"Great communication and problem-solving skills. The data entry work was
+                flawless and completed well before the deadline."</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">MR</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">Maria Rodriguez</span>
+                  <span class="testimonial-role">Operations Manager</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left testimonial-icon"></i>
+              <p class="testimonial-quote">"Jasmine was incredibly helpful in organizing our messy e-commerce inventory.
+                Her attention to detail saved us hours of work every week!"</p>
+              <div class="testimonial-author-wrapper">
+                <div class="testimonial-avatar">JD</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-name">John Doe</span>
+                  <span class="testimonial-role">E-commerce Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- Section 7: Let's Connect -->
     <section class="contact-section" id="contact">
       <div class="container contact-grid">
@@ -485,8 +760,8 @@
           </div>
 
           <div style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
-            <a href="assets/resume.pdf" target="_blank" class="btn btn-outline"
-              style="text-transform: uppercase; letter-spacing: 0.05em;">View Resume</a>
+            <a href="mailto:jasminenalda20@gmail.com" class="btn btn-outline"
+              style="text-transform: uppercase; letter-spacing: 0.05em;">Book a Call</a>
           </div>
 
           <div class="contact-socials-wrapper">
@@ -541,6 +816,17 @@
 
   <!-- JavaScript Main Module -->
   <script type="module" src="js/main.js"></script>
+
+  <!-- Certifications Lightbox -->
+  <div id="certLightbox" class="cert-lightbox">
+    <div class="cert-lightbox-content">
+      <button id="certLightboxClose" class="cert-lightbox-close">&times;</button>
+      <div class="cert-lightbox-img-wrapper">
+        <span class="cert-lightbox-placeholder">[Certificate Image Will Appear Here]</span>
+        <!-- <img src="" id="certLightboxImg" alt="Certificate"> -->
+      </div>
+    </div>
+  </div>
 </body>
 
 </html>

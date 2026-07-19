@@ -1,6 +1,51 @@
 /* Work & Projects Section Styles */
 .projects-section {
-  background-color: var(--bg-page);
+  background-color: transparent;
+}
+
+/* Project Filters */
+.project-filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 20px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--red);
+  color: var(--text-primary);
+}
+
+.filter-btn.active {
+  background-color: var(--red);
+  border-color: var(--red);
+  color: var(--cream);
+}
+
+.filter-icon {
+  font-size: 14px;
+}
+
+.filter-btn.active .filter-icon {
+  color: var(--cream) !important;
 }
 
 .projects-grid {
@@ -198,5 +243,211 @@
 @media (max-width: 768px) {
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* --- Certifications Carousel --- */
+.cert-carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  gap: 20px;
+  margin-top: 3rem;
+  padding-bottom: 24px;
+  /* Space for custom scrollbar */
+  width: 100%;
+}
+
+/* Custom subtle scrollbar for carousel */
+.cert-carousel::-webkit-scrollbar {
+  height: 6px;
+}
+
+.cert-carousel::-webkit-scrollbar-track {
+  background: rgba(150, 150, 150, 0.1);
+  border-radius: 4px;
+}
+
+.cert-carousel::-webkit-scrollbar-thumb {
+  background: rgba(150, 150, 150, 0.3);
+  border-radius: 4px;
+}
+
+.cert-carousel::-webkit-scrollbar-thumb:hover {
+  background: var(--red);
+}
+
+.cert-card {
+  flex: 0 0 calc(33.333% - 14px);
+  /* Show ~3 cards on desktop */
+  scroll-snap-align: start;
+}
+
+.cert-badge-trigger {
+  cursor: pointer;
+}
+
+/* Carousel Nav Buttons */
+.cert-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cert-nav-btn:hover {
+  background-color: var(--red);
+  color: var(--cream);
+  border-color: var(--red);
+}
+
+.cert-prev {
+  left: -54px;
+}
+
+.cert-next {
+  right: -54px;
+}
+
+@media (max-width: 1024px) {
+  .cert-prev {
+    left: -24px;
+  }
+
+  .cert-next {
+    right: -24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cert-nav-btn {
+    display: none;
+    /* Rely on swipe for mobile */
+  }
+}
+
+/* Scroll Indicators */
+.cert-carousel-indicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.cert-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--text-muted);
+  opacity: 0.3;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.cert-dot.active {
+  opacity: 1;
+  background-color: var(--red);
+}
+
+/* Certifications Lightbox */
+.cert-lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.cert-lightbox.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cert-lightbox-content {
+  position: relative;
+  width: 90%;
+  max-width: 800px;
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  transform: scale(0.95);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cert-lightbox.active .cert-lightbox-content {
+  transform: scale(1);
+}
+
+.cert-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 32px;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.cert-lightbox-close:hover {
+  color: var(--red);
+}
+
+.cert-lightbox-img-wrapper {
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .cert-card {
+    flex: 0 0 calc(50% - 10px);
+    /* Show ~2 cards on tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .cert-card {
+    flex: 0 0 calc(85% - 20px);
+    /* Show ~1.5 cards on mobile */
   }
 }

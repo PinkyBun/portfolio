@@ -70,6 +70,10 @@ html.light .logo {
   gap: 0.2rem;
 }
 
+.nav-actions .btn-primary {
+  display: none;
+}
+
 /* Theme Toggle Button — primary right-side action */
 .theme-toggle-btn {
   background: none;
@@ -123,6 +127,10 @@ html.light .theme-toggle-btn .moon-icon {
 @media (min-width: 768px) {
   .nav-menu {
     display: flex;
+  }
+
+  .nav-actions .btn-primary {
+    display: inline-flex;
   }
 }
 

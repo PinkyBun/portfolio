@@ -369,18 +369,18 @@ function initCertCarousel() {
 // --- FAQ Accordion Logic ---
 function initFaq() {
   const faqItems = document.querySelectorAll('.faq-item');
-  
+
   faqItems.forEach(item => {
     const questionBtn = item.querySelector('.faq-question');
     if (!questionBtn) return;
-    
+
     questionBtn.addEventListener('click', () => {
       // Toggle current item
       const isActive = item.classList.contains('active');
-      
+
       // Close all items
       faqItems.forEach(faq => faq.classList.remove('active'));
-      
+
       // If it wasn't active, open it
       if (!isActive) {
         item.classList.add('active');
@@ -398,14 +398,14 @@ function initRoiCalculator() {
   const resultMonthly = document.getElementById('roiResultMonthly');
   const resultYearly = document.getElementById('roiResultYearly');
   const currencySelect = document.getElementById('roiCurrency');
-  
+
   if (!hoursInput || !rateInput || !resultMonthly || !resultYearly) return;
 
   function calculateROI() {
     const hours = parseFloat(hoursInput.value) || 0;
     const rate = parseFloat(rateInput.value) || 0;
     const currency = currencySelect ? currencySelect.value : '$';
-    
+
     // Update displays
     if (hoursDisplay) hoursDisplay.textContent = hours;
     if (rateDisplay) rateDisplay.textContent = currency + rate;
@@ -424,7 +424,7 @@ function initRoiCalculator() {
   hoursInput.addEventListener('input', calculateROI);
   rateInput.addEventListener('input', calculateROI);
   if (currencySelect) currencySelect.addEventListener('change', calculateROI);
-  
+
   // Initial calculation
   calculateROI();
 }

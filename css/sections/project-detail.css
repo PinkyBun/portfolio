@@ -441,3 +441,128 @@
   cursor: pointer;
   z-index: 2001;
 }
+
+/* Before/After Stat Box for Results Section */
+.before-after-stat-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--cream);
+  color: #0e0e0c;
+  border: 0.5px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.before-after-stat-box .ba-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.before-after-stat-box .ba-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.before-after-stat-box .ba-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #0e0e0c;
+  margin: 0;
+}
+
+.before-after-stat-box .ba-arrow {
+  color: var(--red);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.before-after-stat-box .ba-result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  padding-left: 20px;
+  border-left: 1px solid rgba(14, 14, 12, 0.1);
+}
+
+.before-after-stat-box .ba-number {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  color: var(--red);
+  line-height: 1;
+}
+
+.before-after-stat-box .ba-result-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: rgba(14, 14, 12, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+  font-weight: 600;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .before-after-stat-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .before-after-stat-box .ba-arrow {
+    align-self: center;
+    transform: rotate(90deg);
+    margin: 8px 0;
+  }
+  
+  .before-after-stat-box .ba-result {
+    width: 100%;
+    align-items: flex-start;
+    padding-left: 0;
+    padding-top: 16px;
+    border-left: none;
+    border-top: 1px solid rgba(14, 14, 12, 0.1);
+    margin-top: 8px;
+  }
+  
+  .before-after-stat-box .ba-result-label {
+    text-align: left;
+  }
+}
+
+/* Sidebar CTA Card */
+.project-cta-card {
+  margin-top: 24px;
+}
+
+.cta-card-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 32px;
+  color: var(--text-primary);
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+.cta-card-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin: 0;
+}

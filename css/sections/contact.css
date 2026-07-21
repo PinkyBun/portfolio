@@ -12,25 +12,15 @@
 
 @media (min-width: 768px) {
   .contact-grid {
-    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
-  }
-
-  .contact-calendar-card {
-    grid-column: 1 / -1;
-    /* Full width on tablet below the other two */
   }
 }
 
 @media (min-width: 1024px) {
   .contact-grid {
-    grid-template-columns: 2fr 3fr 3fr;
+    grid-template-columns: 1fr 2fr;
     gap: 1.5rem;
-  }
-
-  .contact-calendar-card {
-    grid-column: auto;
-    /* Reset grid column constraint on desktop */
   }
 }
 
@@ -41,10 +31,6 @@
 
   .contact-right-card {
     order: 2;
-  }
-
-  .contact-calendar-card {
-    order: 3;
   }
 }
 

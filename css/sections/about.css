@@ -16,7 +16,8 @@
   }
 }
 
-.about-left-col, .about-right-col {
+.about-left-col,
+.about-right-col {
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -44,6 +45,7 @@
   border-color: var(--cream);
   color: #0e0e0c;
 }
+
 html.light .about-section .card-light {
   background-color: var(--bg-card);
   border-color: var(--border);
@@ -54,6 +56,7 @@ html.light .about-section .card-light {
 .about-card-header {
   margin-bottom: 24px;
 }
+
 .about-card-title {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 32px;
@@ -61,12 +64,15 @@ html.light .about-section .card-light {
   margin-bottom: 4px;
   letter-spacing: 0.05em;
 }
+
 .card-light .about-card-title {
   color: #0e0e0c;
 }
+
 html.light .about-card-title {
   color: var(--text-primary);
 }
+
 .about-card-subtitle {
   font-family: 'Inter', sans-serif;
   font-size: 11px;
@@ -83,6 +89,7 @@ html.light .about-card-title {
   position: relative;
   gap: 20px;
 }
+
 .about-timeline::before {
   content: '';
   position: absolute;
@@ -113,7 +120,8 @@ html.light .about-card-title {
   flex-grow: 1;
 }
 
-.about-timeline-head, .about-edu-head {
+.about-timeline-head,
+.about-edu-head {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -121,7 +129,8 @@ html.light .about-card-title {
   margin-bottom: 6px;
 }
 
-.about-timeline-title, .about-edu-title {
+.about-timeline-title,
+.about-edu-title {
   font-family: 'Inter', sans-serif;
   font-size: 15px;
   font-weight: 600;
@@ -129,11 +138,14 @@ html.light .about-card-title {
   margin: 0;
   line-height: 1.4;
 }
-html.light .about-timeline-title, html.light .about-edu-title {
+
+html.light .about-timeline-title,
+html.light .about-edu-title {
   color: var(--text-primary);
 }
 
-.about-timeline-subtext, .about-edu-subtext {
+.about-timeline-subtext,
+.about-edu-subtext {
   font-family: 'Inter', sans-serif;
   font-size: 13px;
   color: var(--text-muted);
@@ -163,6 +175,7 @@ html.light .about-timeline-title, html.light .about-edu-title {
   padding-bottom: 20px;
   border-bottom: 1px solid var(--border);
 }
+
 .about-edu-item:last-child {
   padding-bottom: 0;
   border-bottom: none;
@@ -174,6 +187,7 @@ html.light .about-timeline-title, html.light .about-edu-title {
   flex-wrap: wrap;
   gap: 12px;
 }
+
 .about-tag {
   background-color: var(--bg-card);
   border: 1px solid var(--border);
@@ -186,6 +200,7 @@ html.light .about-timeline-title, html.light .about-edu-title {
   align-items: center;
   gap: 8px;
 }
+
 html.light .about-tag {
   color: var(--text-primary);
 }
@@ -220,6 +235,7 @@ html.light .about-tag {
   align-items: center;
   gap: 6px;
 }
+
 html.light .about-bio-label {
   color: var(--text-primary);
 }
@@ -236,6 +252,7 @@ html.light .about-bio-label {
   line-height: 1.7;
   margin: 0;
 }
+
 html.light .about-bio-text {
   color: var(--text-muted);
 }
@@ -243,12 +260,14 @@ html.light .about-bio-text {
 .card-light .bold-word {
   color: #0e0e0c !important;
 }
+
 html.light .card-light .bold-word {
   color: var(--text-primary) !important;
 }
 
 .about-dev-section {
-  margin-top: 8px; /* Was 18px top margin in previous step, now handled via padding/margin combo */
+  margin-top: 8px;
+  /* Was 18px top margin in previous step, now handled via padding/margin combo */
   padding-top: 24px;
   border-top: 1px solid rgba(0, 0, 0, 0.1);
   display: flex;
@@ -282,4 +301,58 @@ html.light .about-dev-section {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 15px;
   font-weight: bold;
+}
+
+/* Stat Cards in About Left Column */
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px 20px; /* Reduced padding */
+}
+
+.stat-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 130px; /* Bigger font size */
+  line-height: 0.9;
+  margin-bottom: 0px; /* Reduced margin */
+}
+
+.stat-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-top: 8px; /* Slight top margin to separate from huge number */
+}
+
+/* Specific colors based on svc classes */
+.svc-light .stat-val { color: #0e0e0c; }
+html.dark .svc-light .stat-val { color: var(--text-primary); }
+.svc-light .stat-label { color: #6e6e73; }
+
+.svc-red .stat-val { color: var(--cream); }
+.svc-red .stat-label { color: var(--cream); opacity: 0.8; }
+
+.svc-cream .stat-val { color: #0e0e0c; }
+.svc-cream .stat-label { color: #6e6e73; }
+
+/* Visual connection line between left and right columns */
+@media (min-width: 768px) {
+  .about-new-grid {
+    position: relative;
+  }
+  .about-new-grid::after {
+    content: '';
+    position: absolute;
+    left: 40%; /* Left column is 40fr, right is 60fr. 40% roughly divides them */
+    top: 50px;
+    bottom: 50px;
+    width: 1px;
+    background-color: var(--border);
+    opacity: 0.5;
+  }
 }

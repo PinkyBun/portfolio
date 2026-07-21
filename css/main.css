@@ -10,12 +10,15 @@
 /* Sections */
 @import url('sections/hero.css');
 @import url('sections/about.css');
-
+@import url('sections/problem.css');
 @import url('sections/services.css');
 @import url('sections/skills.css');
 @import url('sections/process.css');
 @import url('sections/projects.css');
+@import url('sections/case-studies.css');
 @import url('sections/testimonials.css');
+@import url('sections/faq.css');
+@import url('sections/roi.css');
 @import url('sections/contact.css');
 
 /* Interactive Elements */

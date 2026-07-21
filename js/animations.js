@@ -144,6 +144,30 @@ export function initAnimations() {
     ...scrollRevealSettings
   });
 
+  // 4.71 Problem Cards
+  gsap.from('#problem .problem-card', {
+    scrollTrigger: { trigger: '#problem', start: "top 85%", once: true },
+    ...scrollRevealSettings
+  });
+
+  // 4.72 Case Studies Cards
+  gsap.from('#case-studies .case-study-card', {
+    scrollTrigger: { trigger: '#case-studies', start: "top 85%", once: true },
+    ...scrollRevealSettings
+  });
+
+  // 4.73 FAQ Items
+  gsap.from('#faq .faq-item', {
+    scrollTrigger: { trigger: '#faq', start: "top 85%", once: true },
+    ...scrollRevealSettings
+  });
+
+  // 4.74 ROI Calculator Cards
+  gsap.from('#roi-calculator .roi-input-card, #roi-calculator .roi-result-card', {
+    scrollTrigger: { trigger: '#roi-calculator', start: "top 85%", once: true },
+    ...scrollRevealSettings
+  });
+
   // 4.8 Testimonials Auto-Slider (Seamless GSAP Loop)
   const testimCarousel = document.querySelector('.testimonial-carousel');
   if (testimCarousel) {

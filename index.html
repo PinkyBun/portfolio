@@ -65,7 +65,10 @@
       </nav>
 
       <!-- Right Nav actions -->
-      <div class="nav-actions">
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 0.5rem;">
+        <a href="#contact" class="btn btn-primary"
+          style="padding: 0.4rem 0.8rem; font-size: 0.8rem; white-space: nowrap; text-transform: uppercase; box-shadow: 0 0 15px rgba(193, 18, 31, 0.4);">Book
+          a Call</a>
         <!-- Theme toggle switch -->
         <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle light/dark theme">
           <!-- Sun icon for light mode -->
@@ -110,6 +113,8 @@
       <a href="#projects" class="nav-link" id="m-nav-projects">Work</a>
       <a href="#certifications" class="nav-link" id="m-nav-certifications">Certifications</a>
       <a href="#contact" class="nav-link" id="m-nav-contact">Contact</a>
+      <a href="#contact" class="btn btn-primary"
+        style="margin-top: 2rem; width: 80%; max-width: 300px; text-align: center;">Book a Call</a>
     </nav>
   </div>
 
@@ -174,6 +179,7 @@
 
       </div>
     </section>
+
 
     <!-- Section 2: About Me -->
     <section class="about-section" id="about" style="display: none;">
@@ -614,6 +620,65 @@
       </div> <!-- End container -->
     </section>
 
+    <!-- New Section: Case Studies -->
+    <section class="case-studies-section" id="case-studies">
+      <div class="container">
+        <span class="section-label"
+          style="font-family: 'Inter', monospace; font-size: 12px; color: var(--red); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px; display: block;">//
+          RESULTS</span>
+        <div class="dual-heading">
+          <span class="bold-word">REAL IMPACT</span>
+          <span class="script-word">real numbers</span>
+        </div>
+
+        <div class="case-study-grid">
+          <!-- PLACEHOLDER CONTENT: Replace with real client data later -->
+          <div class="case-study-card">
+            <span class="cs-industry">E-commerce Business</span>
+            <div class="cs-state">
+              <span class="cs-label">Before</span>
+              <h4 class="cs-title">Manual Order Processing</h4>
+              <p class="cs-desc">Team spent 15 hours a week copying data between Shopify and Google Sheets, leading to
+                delays and human errors.</p>
+            </div>
+            <div class="cs-divider"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="cs-state">
+              <span class="cs-label">After</span>
+              <h4 class="cs-title">Automated Sync</h4>
+              <p class="cs-desc">Real-time automation handles all data transfer instantly. Zero manual entry required.
+              </p>
+            </div>
+            <div class="cs-result">
+              <span class="cs-number">100%</span>
+              <span class="cs-result-label">Time Saved</span>
+            </div>
+          </div>
+
+          <!-- PLACEHOLDER CONTENT: Replace with real client data later -->
+          <div class="case-study-card" style="background-color: var(--bg-secondary);">
+            <span class="cs-industry">Coaching Agency</span>
+            <div class="cs-state">
+              <span class="cs-label">Before</span>
+              <h4 class="cs-title">Messy Lead Follow-up</h4>
+              <p class="cs-desc">Leads fell through the cracks due to manual email follow-ups and disjointed calendar
+                scheduling.</p>
+            </div>
+            <div class="cs-divider"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="cs-state">
+              <span class="cs-label">After</span>
+              <h4 class="cs-title">CRM & Email Sequence</h4>
+              <p class="cs-desc">Automated onboarding flow captures leads, sends initial emails, and books calls without
+                manual input.</p>
+            </div>
+            <div class="cs-result">
+              <span class="cs-number">3x</span>
+              <span class="cs-result-label">More Calls Booked</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 6.75: Testimonials -->
     <section class="testimonials-section" id="testimonials">
       <div class="container">
@@ -739,9 +804,76 @@
         </div>
       </div>
     </section>
+
+
+    <!-- New Section: ROI Calculator -->
+    <section class="roi-section" id="roi-calculator">
+      <div class="container">
+        <span class="section-label"
+          style="font-family: 'Inter', monospace; font-size: 12px; color: var(--red); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px; display: block; text-align: center;">//
+          CALCULATE YOUR SAVINGS</span>
+        <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+          <span class="bold-word">THE ROI OF</span>
+          <span class="script-word">automation</span>
+        </div>
+
+        <div class="roi-container">
+          <div class="roi-input-card">
+            <p class="roi-intro">Find out how much money and time you're losing to manual tasks. Enter your estimates
+              below:</p>
+
+            <div class="roi-form-group">
+              <div class="roi-label-row">
+                <label for="roiHours" class="roi-label">Hours spent on manual tasks per week</label>
+                <span class="roi-val-display" id="roiHoursDisplay">15</span>
+              </div>
+              <input type="range" id="roiHours" class="roi-range" min="0" max="100" step="1" value="15">
+            </div>
+
+            <div class="roi-form-group">
+              <div class="roi-label-row">
+                <label for="roiRate" class="roi-label">Your hourly rate / cost per hour</label>
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                  <select id="roiCurrency" class="roi-currency-select" aria-label="Select Currency">
+                    <option value="$">USD ($)</option>
+                    <option value="€">EUR (€)</option>
+                    <option value="£">GBP (£)</option>
+                    <option value="A$">AUD (A$)</option>
+                    <option value="₱">PHP (₱)</option>
+                  </select>
+                  <span class="roi-val-display" id="roiRateDisplay">$50</span>
+                </div>
+              </div>
+              <input type="range" id="roiRate" class="roi-range" min="0" max="250" step="5" value="50">
+            </div>
+          </div>
+
+          <div class="roi-result-card">
+            <div class="roi-result-title">Estimated Savings</div>
+
+            <div class="roi-savings-block">
+              <div class="roi-savings-label">Monthly Savings</div>
+              <div class="roi-savings-value monthly" id="roiResultMonthly">$0</div>
+            </div>
+
+            <div class="roi-savings-block">
+              <div class="roi-savings-label">Yearly Savings</div>
+              <div class="roi-savings-value" id="roiResultYearly">$0</div>
+            </div>
+
+            <div class="roi-cta-wrapper">
+              <a href="#contact" class="btn btn-outline"
+                style="text-transform: uppercase; letter-spacing: 0.05em; white-space: normal; padding: 1rem 1.5rem;">Let's
+                build your automation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 7: Let's Connect -->
     <section class="contact-section" id="contact">
-      <div class="container contact-grid">
+      <div class="contact-grid" style="max-width: 1800px; width: 95%; margin: 0 auto;">
         <!-- Left Side: Dark Info Card -->
         <div class="card card-default contact-left-card">
           <div class="dual-heading">
@@ -759,10 +891,7 @@
             <a href="mailto:hello@yourname.com" class="contact-email-value" id="contactEmailLink">hello@yourname.com</a>
           </div>
 
-          <div style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
-            <a href="mailto:jasminenalda20@gmail.com" class="btn btn-outline"
-              style="text-transform: uppercase; letter-spacing: 0.05em;">Book a Call</a>
-          </div>
+
 
           <div class="contact-socials-wrapper">
             <span class="socials-label">Socials</span>
@@ -796,6 +925,99 @@
             <div class="form-success-message" id="formSuccessMessage">Success! Message sent successfully.</div>
           </div>
         </div>
+
+        <!-- Right Side: Calendly Booking Column (New) -->
+        <div class="card card-default contact-calendar-card">
+          <span class="section-label"
+            style="font-family: 'Inter', monospace; font-size: 12px; color: var(--red); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 1rem; display: block;">//
+            BOOK A CALL</span>
+          <div class="calendly-embed-container"
+            style="border-radius: 8px; overflow-x: hidden; overflow-y: auto; position: relative; width: 100%;">
+            <div class="calendly-inline-widget" data-url="https://calendly.com/jasminenalda21/new-meeting"
+              style="width: 100%; min-width: 320px; height: 650px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moved Section: FAQ -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <span class="section-label"
+          style="font-family: 'Inter', monospace; font-size: 12px; color: var(--red); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px; display: block; text-align: center;">//
+          FAQ</span>
+        <div class="dual-heading" style="text-align: center; margin: 0 auto; display: block; width: fit-content;">
+          <span class="bold-word">QUESTIONS</span>
+          <span class="script-word">answered</span>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              How long does automation setup take?
+              <i class="fa-solid fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Setup time varies based on complexity. A simple zap might take a few hours, while a full CRM migration
+                and multi-step automation workflow usually takes 1-2 weeks.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Do I need to be techy to work with you?
+              <i class="fa-solid fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Not at all! I handle the entire technical setup and build the systems in the background. I'll provide
+                you with simple, step-by-step videos on how to use the finished product.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Is there a monthly maintenance fee?
+              <i class="fa-solid fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Once the system is built, it's yours. You only pay for the software subscriptions (like Make.com or
+                Zapier). I do offer optional monthly retainers if you want ongoing tweaks and new automations added
+                regularly.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              What if I already have some systems in place?
+              <i class="fa-solid fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Perfect! We'll start with a tech audit to see what you're currently using. My goal is to integrate and
+                optimize your existing tools, not necessarily replace everything you're comfortable with.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              How do we get started?
+              <i class="fa-solid fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Click the "Book a Call" button to schedule a free 15-minute discovery chat. We'll discuss your current
+                bottlenecks and see if automation is the right fit for your business.
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -816,6 +1038,9 @@
 
   <!-- JavaScript Main Module -->
   <script type="module" src="js/main.js"></script>
+
+  <!-- Calendly widget script -->
+  <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
 
   <!-- Certifications Lightbox -->
   <div id="certLightbox" class="cert-lightbox">

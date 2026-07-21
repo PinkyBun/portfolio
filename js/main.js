@@ -24,6 +24,8 @@ const init = () => {
   initForm();
   initLightbox();
   initCertCarousel();
+  initFaq();
+  initRoiCalculator();
 
   // Wait for full window load (including fonts/CDNs) before running animations
   if (document.readyState === 'complete') {
@@ -362,4 +364,67 @@ function initCertCarousel() {
       });
     });
   }
+}
+
+// --- FAQ Accordion Logic ---
+function initFaq() {
+  const faqItems = document.querySelectorAll('.faq-item');
+  
+  faqItems.forEach(item => {
+    const questionBtn = item.querySelector('.faq-question');
+    if (!questionBtn) return;
+    
+    questionBtn.addEventListener('click', () => {
+      // Toggle current item
+      const isActive = item.classList.contains('active');
+      
+      // Close all items
+      faqItems.forEach(faq => faq.classList.remove('active'));
+      
+      // If it wasn't active, open it
+      if (!isActive) {
+        item.classList.add('active');
+      }
+    });
+  });
+}
+
+// --- ROI Calculator Logic ---
+function initRoiCalculator() {
+  const hoursInput = document.getElementById('roiHours');
+  const rateInput = document.getElementById('roiRate');
+  const hoursDisplay = document.getElementById('roiHoursDisplay');
+  const rateDisplay = document.getElementById('roiRateDisplay');
+  const resultMonthly = document.getElementById('roiResultMonthly');
+  const resultYearly = document.getElementById('roiResultYearly');
+  const currencySelect = document.getElementById('roiCurrency');
+  
+  if (!hoursInput || !rateInput || !resultMonthly || !resultYearly) return;
+
+  function calculateROI() {
+    const hours = parseFloat(hoursInput.value) || 0;
+    const rate = parseFloat(rateInput.value) || 0;
+    const currency = currencySelect ? currencySelect.value : '$';
+    
+    // Update displays
+    if (hoursDisplay) hoursDisplay.textContent = hours;
+    if (rateDisplay) rateDisplay.textContent = currency + rate;
+
+    // Assume 75% reduction in manual hours
+    const hoursSavedPerWeek = hours * 0.75;
+    const weeklySavings = hoursSavedPerWeek * rate;
+    const monthlySavings = weeklySavings * 4.33; // Avg weeks in a month
+    const yearlySavings = weeklySavings * 52;
+
+    // Format numbers
+    resultMonthly.textContent = currency + Math.round(monthlySavings).toLocaleString();
+    resultYearly.textContent = currency + Math.round(yearlySavings).toLocaleString();
+  }
+
+  hoursInput.addEventListener('input', calculateROI);
+  rateInput.addEventListener('input', calculateROI);
+  if (currencySelect) currencySelect.addEventListener('change', calculateROI);
+  
+  // Initial calculation
+  calculateROI();
 }

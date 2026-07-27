@@ -6,6 +6,7 @@
 }
 
 html {
+  background-color: var(--bg-page);
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
@@ -14,7 +15,7 @@ html {
 }
 
 body {
-  background-color: var(--bg-page);
+  background-color: transparent;
   background-image: var(--bg-image);
   background-size: cover;
   background-position: center;

@@ -804,7 +804,7 @@
         <!-- Right Side: Cream Form Card with Calendly Embed -->
         <div class="card card-light contact-right-card">
           <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: stretch; height: 100%;">
-            
+
             <!-- Form Column -->
             <div style="display: flex; flex-direction: column; flex: 1 1 280px;">
               <span class="form-label-top">Send a message</span>
@@ -821,10 +821,12 @@
 
                 <div class="form-group" style="flex-grow: 1; display: flex; flex-direction: column;">
                   <label for="formMessage" class="form-field-label">Message</label>
-                  <textarea id="formMessage" placeholder="Your Message" class="form-input" style="flex-grow: 1;"></textarea>
+                  <textarea id="formMessage" placeholder="Your Message" class="form-input"
+                    style="flex-grow: 1;"></textarea>
                 </div>
 
-                <button type="button" class="btn btn-primary btn-submit" id="formSubmitBtn" style="margin-top: auto;">Submit</button>
+                <button type="button" class="btn btn-primary btn-submit" id="formSubmitBtn"
+                  style="margin-top: auto;">Submit</button>
                 <div class="form-success-message" id="formSuccessMessage">Success! Message sent successfully.</div>
               </div>
             </div>
@@ -832,9 +834,11 @@
             <!-- Calendly Column -->
             <div style="display: flex; flex-direction: column; flex: 1 1 280px;">
               <span class="form-label-top" style="color: var(--red);">// BOOK A CALL</span>
-              <div class="calendly-embed-container" style="border: var(--border-width) solid var(--border); border-radius: 8px; padding: 1rem; position: relative; width: 100%; flex-grow: 1; max-height: 550px; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;">
+              <div class="calendly-embed-container"
+                style="border: var(--border-width) solid var(--border); border-radius: 8px; padding: 1rem; position: relative; width: 100%; flex-grow: 1; height: 630px; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;">
                 <!-- Height is set to 950px to ensure the entire Calendly UI fits, while the container handles the scrolling -->
-                <div class="calendly-inline-widget" data-url="https://calendly.com/jasminenalda21/new-meeting" style="width: 100%; height: 950px; min-width: 250px;"></div>
+                <div class="calendly-inline-widget" data-url="https://calendly.com/jasminenalda21/new-meeting"
+                  style="width: 100%; height: 950px; min-width: 250px;"></div>
               </div>
             </div>
 

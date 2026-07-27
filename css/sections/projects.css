@@ -289,6 +289,11 @@
   cursor: pointer;
 }
 
+.cert-card .card-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+
 /* Carousel Nav Buttons */
 .cert-nav-btn {
   position: absolute;

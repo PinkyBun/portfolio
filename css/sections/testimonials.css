@@ -3,6 +3,10 @@
   background-color: transparent;
 }
 
+.testimonials-section .container {
+  max-width: 1500px;
+}
+
 .testimonial-label {
   font-family: 'Inter', monospace;
   font-size: 12px;
@@ -32,7 +36,7 @@
 }
 
 .testimonial-card {
-  flex: 0 0 calc(33.333% - 16px);
+  flex: 0 0 calc(25% - 18px);
 
   border-radius: 16px;
   border: 1px solid var(--border);

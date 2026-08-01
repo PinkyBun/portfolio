@@ -283,9 +283,14 @@ function initLightbox() {
     lightbox.classList.remove('active');
   };
 
+  const lightboxImg = document.getElementById('certLightboxImg');
+
   triggers.forEach(trigger => {
     trigger.addEventListener('click', (e) => {
       e.preventDefault();
+      if (lightboxImg && trigger.dataset.imgSrc) {
+        lightboxImg.src = trigger.dataset.imgSrc;
+      }
       lightbox.classList.add('active');
     });
   });

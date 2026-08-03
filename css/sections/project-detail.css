@@ -1,8 +1,13 @@
 /* Project Detail Page Styles */
 
 .project-detail-main {
-  padding-top: 100px; /* Account for navbar */
+  padding-top: 100px;
+  /* Account for navbar */
   min-height: 100vh;
+}
+
+.project-detail-main .container {
+  max-width: 1500px;
 }
 
 .project-hero,
@@ -149,7 +154,8 @@
   height: 100%;
   opacity: 0;
   transition: opacity 0.5s ease-in-out;
-  background-color: #333; /* gray box */
+  background-color: #333;
+  /* gray box */
 }
 
 .slide.active {
@@ -377,6 +383,7 @@
   .project-details-layout {
     grid-template-columns: 1fr;
   }
+
   .project-sidebar {
     position: static;
   }
@@ -386,16 +393,20 @@
   .project-metadata-grid {
     grid-template-columns: 1fr;
   }
+
   .slider-wrapper {
     height: 300px;
   }
+
   .slider-btn {
     width: 36px;
     height: 36px;
   }
+
   .slider-prev {
     left: calc(var(--section-padding-x) + 12px);
   }
+
   .slider-next {
     right: calc(var(--section-padding-x) + 12px);
   }
@@ -423,7 +434,8 @@
   pointer-events: auto;
 }
 
-#lightbox img, #lightbox .lightbox-content {
+#lightbox img,
+#lightbox .lightbox-content {
   max-width: 90vw;
   max-height: 90vh;
   border-radius: 8px;
@@ -523,13 +535,13 @@
     flex-direction: column;
     align-items: flex-start;
   }
-  
+
   .before-after-stat-box .ba-arrow {
     align-self: center;
     transform: rotate(90deg);
     margin: 8px 0;
   }
-  
+
   .before-after-stat-box .ba-result {
     width: 100%;
     align-items: flex-start;
@@ -539,7 +551,7 @@
     border-top: 1px solid rgba(14, 14, 12, 0.1);
     margin-top: 8px;
   }
-  
+
   .before-after-stat-box .ba-result-label {
     text-align: left;
   }

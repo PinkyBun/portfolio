@@ -99,25 +99,22 @@
       <div class="breadcrumb">
         <a href="../index.html">Home</a> &gt;
         <a href="../index.html#projects">Work</a> &gt;
-        <span class="current-page">Project Name</span>
+        <span class="current-page">Export Account Transactions from Xero &gt; Upload CSV to Asana</span>
       </div>
       <a href="../index.html#projects" class="back-button">&larr; Back to Work</a>
     </div>
 
     <!-- Project Hero -->
     <div class="container project-hero">
-      <h1 class="project-headline">Project Name</h1>
+      <h1 class="project-headline">Export Account Transactions from Xero &gt; Upload CSV to Asana</h1>
       <hr class="project-divider">
       <div class="project-metadata-grid">
         <div class="metadata-col">
-          <span class="metadata-label">Category</span>
-          <span class="metadata-value">Category Name</span>
-        </div>
-        <div class="metadata-col">
           <span class="metadata-label">Tools Used</span>
           <div class="tools-pills-container">
-            <span class="tool-pill">Tool 1</span>
-            <span class="tool-pill">Tool 2</span>
+            <span class="tool-pill">Make.com</span>
+            <span class="tool-pill">Xero API</span>
+            <span class="tool-pill">Asana</span>
           </div>
         </div>
         <div class="metadata-col">
@@ -154,25 +151,22 @@
       <div class="project-content">
         <div class="content-section">
           <h2 class="section-title">Project Overview</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+          <p>This automation detects when a task is marked complete in Asana, pulls transaction-level data from Xero using the Journals endpoint as a substitute for the unsupported Account Transactions report, formats it into a CSV that mirrors the manually downloaded report, and uploads it back to Asana as an attachment on the completed task.</p>
         </div>
 
         <div class="content-section">
           <h2 class="section-title">The Challenge</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
-            dolore magna aliqua.</p>
+          <p>The client needed a way to automatically archive Xero's General Ledger Detail report whenever a related task is completed in Asana. However, Xero's API does not support this specific report directly.</p>
         </div>
 
         <div class="content-section">
           <h2 class="section-title">My Approach</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam.</p>
+          <p>Researched Xero's API and found that the Journals endpoint could serve as a reliable substitute for the Account Transactions report. Built a Make.com scenario that triggers on Asana task completion, calls the Xero API, iterates through each transaction record, stages the data in Google Sheets, aggregates it into a CSV format matching the manual download, then uploads the file back to the completed Asana task and clears the staging sheet for the next run.</p>
         </div>
 
         <div class="content-section">
           <h2 class="section-title">Results</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+          <p>Automated a manual reporting task that previously required logging into Xero, running the report, downloading it, and manually attaching it to Asana. The process now runs automatically the moment a task is marked complete.</p>
         </div>
       </div>
 
@@ -180,23 +174,16 @@
       <div class="project-sidebar">
         <div class="project-info-card">
           <div class="info-row">
-            <span class="info-label">Project Type</span>
-            <span class="info-value">Client Work</span>
-          </div>
-          <div class="info-row">
             <span class="info-label">Tools Used</span>
             <div class="tools-pills-container">
-              <span class="tool-pill">Figma</span>
-              <span class="tool-pill">Notion</span>
+              <span class="tool-pill">Make.com</span>
+              <span class="tool-pill">Xero API</span>
+              <span class="tool-pill">Asana</span>
             </div>
           </div>
           <div class="info-row">
-            <span class="info-label">Category</span>
-            <span class="info-value">Category Name</span>
-          </div>
-          <div class="info-row">
             <span class="info-label">Duration</span>
-            <span class="info-value">3 Weeks</span>
+            <span class="info-value">Started and completed 3 Aug 2026 (same-day build)</span>
           </div>
           <div class="info-row">
             <span class="info-label">Status</span>
